@@ -1,0 +1,11 @@
+Microchip Technology Inc. - Microchip Libero Software Release 2025.1 (Version 2025.1.0.14)
+
+Date      :  Fri Jul 31 10:47:51 2026
+Project   :  C:\Users\huydr\Downloads\BACKUP\BACKUP
+Component :  testbench
+Family    :  PolarFireSoC
+
+
+Stimulus files for all Simulation tools:
+    C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/testbench/testbench.v
+

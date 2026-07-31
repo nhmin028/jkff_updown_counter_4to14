@@ -1,0 +1,320 @@
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09M-5
+Install: C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro
+OS: Windows 10 or later
+Hostname: MINH
+
+Implementation : synthesis
+Synopsys HDL Compiler, Version comp202309synp1, Build 540R, Built Apr 29 2025 09:15:16, @
+
+@N|Running in 64-bit mode
+###########################################################[
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09M-5
+Install: C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro
+OS: Windows 10 or later
+Hostname: MINH
+
+Implementation : synthesis
+Synopsys Verilog Compiler, Version comp202309synp1, Build 540R, Built Apr 29 2025 09:15:16, @
+
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+
+@I::"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v" (library work)
+@I::"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\vlog\hypermods.v" (library __hyper__lib__)
+@I::"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v" (library work)
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":21:13:21:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":61:13:61:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":88:13:88:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":118:13:118:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":168:13:168:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":213:13:213:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":232:13:232:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":281:13:281:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":335:13:335:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":657:13:657:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":761:13:761:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":795:13:795:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":1059:13:1059:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":1369:13:1369:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":1396:13:1396:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":1441:13:1441:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":1474:13:1474:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":1492:13:1492:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":1518:13:1518:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":1559:13:1559:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":1581:13:1581:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":1599:13:1599:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":1616:13:1616:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":1635:13:1635:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":1652:13:1652:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":1681:13:1681:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":1712:13:1712:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":1802:13:1802:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":2026:13:2026:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":2187:13:2187:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":2203:13:2203:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":2219:13:2219:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":2235:13:2235:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":2267:13:2267:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":2648:13:2648:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":3661:13:3661:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":3732:13:3732:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":3861:13:3861:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":3879:13:3879:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":3896:13:3896:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":3911:13:3911:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":3926:13:3926:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":3953:13:3953:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":4067:13:4067:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":4098:13:4098:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":4144:13:4144:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":4255:13:4255:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":4439:13:4439:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":4480:13:4480:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":4506:13:4506:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":4523:13:4523:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":4600:13:4600:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":5364:13:5364:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":6174:13:6174:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":6283:13:6283:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":6321:13:6321:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":6394:13:6394:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":7283:13:7283:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":8340:13:8340:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":9299:13:9299:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":10035:13:10035:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":10750:13:10750:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":10784:13:10784:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":10820:13:10820:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":10867:13:10867:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":10901:13:10901:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":11767:13:11767:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":12810:13:12810:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":12822:15:12822:27|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":12831:13:12831:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":12843:13:12843:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v":12856:13:12856:25|User defined pragma syn_black_box detected
+
+@I::"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\buffer.v" (library work)
+@I::"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\clock_divider.v" (library work)
+@I::"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\jkff.v" (library work)
+@I::"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\rst1jkff.v" (library work)
+@I::"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\work\main\main.v" (library work)
+@I::"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\MSS_syn_comps.v" (library work)
+@W: CG100 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\MSS_syn_comps.v":798:13:798:25|User defined pragma syn_black_box detected
+
+Verilog syntax check successful!
+Selecting top level module main
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":121:7:121:10|Synthesizing module AND2 in library work.
+Running optimization stage 1 on AND2 .......
+Finished optimization stage 1 on AND2 (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":151:7:151:10|Synthesizing module AND3 in library work.
+Running optimization stage 1 on AND3 .......
+Finished optimization stage 1 on AND3 (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+@N: CG364 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\buffer.v":1:7:1:14|Synthesizing module buffer_x in library work.
+Running optimization stage 1 on buffer_x .......
+Finished optimization stage 1 on buffer_x (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+@N: CG364 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\clock_divider.v":1:7:1:15|Synthesizing module chiatanso in library work.
+Running optimization stage 1 on chiatanso .......
+Finished optimization stage 1 on chiatanso (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+@N: CG364 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\jkff.v":1:7:1:11|Synthesizing module jk_ff in library work.
+@N: CG179 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\jkff.v":14:24:14:24|Removing redundant assignment.
+Running optimization stage 1 on jk_ff .......
+Finished optimization stage 1 on jk_ff (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 99MB)
+@N: CG364 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\rst1jkff.v":1:7:1:15|Synthesizing module jkff_rst1 in library work.
+@N: CG179 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\rst1jkff.v":14:24:14:24|Removing redundant assignment.
+Running optimization stage 1 on jkff_rst1 .......
+Finished optimization stage 1 on jkff_rst1 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 99MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":127:7:127:11|Synthesizing module NAND2 in library work.
+Running optimization stage 1 on NAND2 .......
+Finished optimization stage 1 on NAND2 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 99MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":139:7:139:10|Synthesizing module NOR2 in library work.
+Running optimization stage 1 on NOR2 .......
+Finished optimization stage 1 on NOR2 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 99MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":169:7:169:10|Synthesizing module NOR3 in library work.
+Running optimization stage 1 on NOR3 .......
+Finished optimization stage 1 on NOR3 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 99MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":205:7:205:10|Synthesizing module NOR4 in library work.
+Running optimization stage 1 on NOR4 .......
+Finished optimization stage 1 on NOR4 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 99MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":133:7:133:9|Synthesizing module OR2 in library work.
+Running optimization stage 1 on OR2 .......
+Finished optimization stage 1 on OR2 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 99MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":163:7:163:9|Synthesizing module OR3 in library work.
+Running optimization stage 1 on OR3 .......
+Finished optimization stage 1 on OR3 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 99MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":145:7:145:10|Synthesizing module XOR2 in library work.
+Running optimization stage 1 on XOR2 .......
+Finished optimization stage 1 on XOR2 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 99MB)
+@N: CG364 :"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\work\main\main.v":9:7:9:10|Synthesizing module main in library work.
+Running optimization stage 1 on main .......
+Finished optimization stage 1 on main (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 99MB)
+Running optimization stage 2 on main .......
+Finished optimization stage 2 on main (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+Running optimization stage 2 on XOR2 .......
+Finished optimization stage 2 on XOR2 (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+Running optimization stage 2 on OR3 .......
+Finished optimization stage 2 on OR3 (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+Running optimization stage 2 on OR2 .......
+Finished optimization stage 2 on OR2 (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+Running optimization stage 2 on NOR4 .......
+Finished optimization stage 2 on NOR4 (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+Running optimization stage 2 on NOR3 .......
+Finished optimization stage 2 on NOR3 (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+Running optimization stage 2 on NOR2 .......
+Finished optimization stage 2 on NOR2 (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+Running optimization stage 2 on NAND2 .......
+Finished optimization stage 2 on NAND2 (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+Running optimization stage 2 on jkff_rst1 .......
+Finished optimization stage 2 on jkff_rst1 (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+Running optimization stage 2 on jk_ff .......
+Finished optimization stage 2 on jk_ff (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+Running optimization stage 2 on chiatanso .......
+Finished optimization stage 2 on chiatanso (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+Running optimization stage 2 on buffer_x .......
+Finished optimization stage 2 on buffer_x (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+Running optimization stage 2 on AND3 .......
+Finished optimization stage 2 on AND3 (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+Running optimization stage 2 on AND2 .......
+Finished optimization stage 2 on AND2 (CPU Time 0h:00m:00s, Memory Used current: 98MB peak: 99MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: C:\Users\huydr\Downloads\BACKUP\BACKUP\synthesis\synwork\layer0.duruntime
+
+
+
+At c_ver Exit (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:04s; Memory used current: 99MB peak: 100MB)
+
+Process took 0h:00m:04s realtime, 0h:00m:04s cputime
+
+Process completed successfully.
+# Thu Jul 30 13:29:14 2026
+
+###########################################################]
+###########################################################[
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09M-5
+Install: C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro
+OS: Windows 10 or later
+Hostname: MINH
+
+Implementation : synthesis
+Synopsys Synopsys Netlist Linker, Version comp202309synp1, Build 540R, Built Apr 29 2025 09:15:16, @
+
+@N|Running in 64-bit mode
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 92MB peak: 93MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Thu Jul 30 13:29:14 2026
+
+###########################################################]
+
+For a summary of runtime and memory usage for all design units, please see file:
+==========================================================
+@L: C:\Users\huydr\Downloads\BACKUP\BACKUP\synthesis\synwork\main_comp.rt.csv
+
+@END
+
+At c_hdl Exit (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:04s; Memory used current: 24MB peak: 25MB)
+
+Process took 0h:00m:04s realtime, 0h:00m:04s cputime
+
+Process completed successfully.
+# Thu Jul 30 13:29:14 2026
+
+###########################################################]

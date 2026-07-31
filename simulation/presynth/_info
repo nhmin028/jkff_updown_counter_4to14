@@ -1,0 +1,387 @@
+m255
+K4
+z2
+!s11f vlog 2024.3 2024.09, Sep 11 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/huydr/Downloads/tesst/testnew/simulation
+vbuffer_x
+2C:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/buffer.v
+Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+!s110 1785434202
+!i10b 1
+!s100 6N3:cZN2`dV7;5z2AN[:j3
+IdJKc64EAJ;96BTh@<IMm11
+S1
+Z2 dC:/Users/huydr/Downloads/BACKUP/BACKUP/simulation
+w1785348004
+8C:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/buffer.v
+FC:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/buffer.v
+!i122 403
+L0 1 8
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 OW;L;2024.3;79
+r1
+!s85 0
+31
+!s108 1785434202.000000
+!s107 C:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/buffer.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/buffer.v|
+!s101 -O0
+!i113 1
+Z5 o-sv -work presynth -O0
+Z6 tCvgOpt 0
+vchiatanso
+2C:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/clock_divider.v
+R1
+!s110 1785389883
+!i10b 1
+!s100 KS4S_joB^cOnF5DDZQ[?<1
+I9LFGeC50;h?XchI=aO]m41
+S1
+R2
+w1785335398
+8C:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/clock_divider.v
+FC:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/clock_divider.v
+!i122 353
+L0 1 23
+R3
+R4
+r1
+!s85 0
+31
+!s108 1785389883.000000
+!s107 C:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/clock_divider.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/clock_divider.v|
+!s101 -O0
+!i113 1
+R5
+R6
+vCLK_GEN
+2C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/CLK_GEN/1.0.1/CLK_GEN.v
+R1
+Z7 !s110 1785469705
+!i10b 1
+!s100 ENAZ0SKCmSE9YR07;fg641
+I=EQQJHUK;=MJDGW<zSkHE0
+S1
+R2
+w1785243959
+8C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/CLK_GEN/1.0.1/CLK_GEN.v
+FC:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/CLK_GEN/1.0.1/CLK_GEN.v
+!i122 425
+L0 2 26
+R3
+R4
+r1
+!s85 0
+31
+Z8 !s108 1785469705.000000
+!s107 C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/CLK_GEN/1.0.1/CLK_GEN.v|
+!s90 -reportprogress|300|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/CLK_GEN/1.0.1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/CLK_GEN_C0|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/RESET_GEN/1.0.1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C0|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/testbench|-sv|-work|presynth|C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/CLK_GEN/1.0.1/CLK_GEN.v|
+!s101 -O0
+!i113 1
+R5
+Z9 !s92 +incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/CLK_GEN/1.0.1 +incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/CLK_GEN_C0 +incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/RESET_GEN/1.0.1 +incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C0 +incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C1 +incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/testbench -sv -work presynth -O0
+R6
+n@c@l@k_@g@e@n
+vCLK_GEN_C0
+2C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/CLK_GEN_C0/CLK_GEN_C0.v
+R1
+R7
+!i10b 1
+!s100 :ODK6k@^G:f2>9<J5]Kde1
+Il5gn4VUCB:ER6En<PWTZR1
+S1
+R2
+w1785337730
+8C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/CLK_GEN_C0/CLK_GEN_C0.v
+FC:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/CLK_GEN_C0/CLK_GEN_C0.v
+!i122 426
+Z10 L0 23 33
+R3
+R4
+r1
+!s85 0
+31
+R8
+!s107 C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/CLK_GEN_C0/CLK_GEN_C0.v|
+!s90 -reportprogress|300|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/CLK_GEN/1.0.1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/CLK_GEN_C0|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/RESET_GEN/1.0.1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C0|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/testbench|-sv|-work|presynth|C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/CLK_GEN_C0/CLK_GEN_C0.v|
+!s101 -O0
+!i113 1
+R5
+R9
+R6
+n@c@l@k_@g@e@n_@c0
+vjk_ff
+2C:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/jkff.v
+R1
+!s110 1785469704
+!i10b 1
+!s100 GggFb5zd]bZK@RZO0E_Oc1
+I>KUJOFZDGfjZ<?QG@Q54[0
+S1
+R2
+w1785347718
+8C:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/jkff.v
+FC:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/jkff.v
+!i122 422
+Z11 L0 1 22
+R3
+R4
+r1
+!s85 0
+31
+!s108 1785469704.000000
+!s107 C:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/jkff.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/jkff.v|
+!s101 -O0
+!i113 1
+R5
+R6
+vjkff_rst1
+2C:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/rst1jkff.v
+R1
+R7
+!i10b 1
+!s100 ;IcEa9J[e`cGDnVSoK69_2
+IiTS1Q_l_]5=o1VZnT>jK>0
+S1
+R2
+w1785347976
+8C:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/rst1jkff.v
+FC:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/rst1jkff.v
+!i122 423
+R11
+R3
+R4
+r1
+!s85 0
+31
+R8
+!s107 C:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/rst1jkff.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/Users/huydr/Downloads/BACKUP/BACKUP/hdl/rst1jkff.v|
+!s101 -O0
+!i113 1
+R5
+R6
+vmain
+2C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/main/main.v
+R1
+R7
+!i10b 1
+!s100 GizJ7<<b[U9b]mh<z2D=61
+I0LLf[eI@K4hNlkN]iK?B=0
+S1
+R2
+w1785469668
+8C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/main/main.v
+FC:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/main/main.v
+!i122 424
+L0 9 296
+R3
+R4
+r1
+!s85 0
+31
+R8
+!s107 C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/main/main.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/main/main.v|
+!s101 -O0
+!i113 1
+R5
+R6
+vmain_ai_testbench
+2C:/Users/huydr/Downloads/tesst/testnew/component/work/main_ai_testbench/main_ai_testbench.v
+R1
+!s110 1785342852
+!i10b 1
+!s100 3nzU8ci6XPzk8H8[?mGQ=0
+IoGza=`83F;3SZ808ga@WG1
+S1
+R0
+w1785342798
+8C:/Users/huydr/Downloads/tesst/testnew/component/work/main_ai_testbench/main_ai_testbench.v
+FC:/Users/huydr/Downloads/tesst/testnew/component/work/main_ai_testbench/main_ai_testbench.v
+!i122 129
+Z12 L0 9 76
+R3
+R4
+r1
+!s85 0
+31
+!s108 1785342852.000000
+!s107 C:/Users/huydr/Downloads/tesst/testnew/component/work/main_ai_testbench/main_ai_testbench.v|
+!s90 -reportprogress|300|+incdir+C:/Users/huydr/Downloads/tesst/testnew/component/Actel/Simulation/CLK_GEN/1.0.1|+incdir+C:/Users/huydr/Downloads/tesst/testnew/component/work/CLK_GEN_C0|+incdir+C:/Users/huydr/Downloads/tesst/testnew/component/Actel/Simulation/RESET_GEN/1.0.1|+incdir+C:/Users/huydr/Downloads/tesst/testnew/component/work/RESET_GEN_C0|+incdir+C:/Users/huydr/Downloads/tesst/testnew/component/work/RESET_GEN_C1|+incdir+C:/Users/huydr/Downloads/tesst/testnew/component/work/main_ai_testbench|-sv|-work|presynth|C:/Users/huydr/Downloads/tesst/testnew/component/work/main_ai_testbench/main_ai_testbench.v|
+!s101 -O0
+!i113 1
+R5
+!s92 +incdir+C:/Users/huydr/Downloads/tesst/testnew/component/Actel/Simulation/CLK_GEN/1.0.1 +incdir+C:/Users/huydr/Downloads/tesst/testnew/component/work/CLK_GEN_C0 +incdir+C:/Users/huydr/Downloads/tesst/testnew/component/Actel/Simulation/RESET_GEN/1.0.1 +incdir+C:/Users/huydr/Downloads/tesst/testnew/component/work/RESET_GEN_C0 +incdir+C:/Users/huydr/Downloads/tesst/testnew/component/work/RESET_GEN_C1 +incdir+C:/Users/huydr/Downloads/tesst/testnew/component/work/main_ai_testbench -sv -work presynth -O0
+R6
+vnor_5input
+2C:/Users/huydr/Downloads/tesst/testnew/hdl/nor_5.v
+R1
+!s110 1785381881
+!i10b 1
+!s100 j9D_8<8AhboNJK9m3O<_J3
+IETFEzUUzSmW8EA55[h1P02
+S1
+R0
+w1785348018
+8C:/Users/huydr/Downloads/tesst/testnew/hdl/nor_5.v
+FC:/Users/huydr/Downloads/tesst/testnew/hdl/nor_5.v
+!i122 289
+L0 1 12
+R3
+R4
+r1
+!s85 0
+31
+!s108 1785381881.000000
+!s107 C:/Users/huydr/Downloads/tesst/testnew/hdl/nor_5.v|
+!s90 -sv|-work|presynth|C:/Users/huydr/Downloads/tesst/testnew/hdl/nor_5.v|
+!s101 -O0
+!i113 1
+R5
+R6
+vRESET_GEN
+2C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/RESET_GEN/1.0.1/RESET_GEN.v
+R1
+R7
+!i10b 1
+!s100 ;?Qa1bG`6VmX_Chmk5E6D1
+IniYPl308oS`jfkWXSgni:0
+S1
+R2
+w1785243965
+8C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/RESET_GEN/1.0.1/RESET_GEN.v
+FC:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/RESET_GEN/1.0.1/RESET_GEN.v
+!i122 427
+L0 3 25
+R3
+R4
+r1
+!s85 0
+31
+R8
+!s107 C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/RESET_GEN/1.0.1/RESET_GEN.v|
+!s90 -reportprogress|300|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/CLK_GEN/1.0.1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/CLK_GEN_C0|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/RESET_GEN/1.0.1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C0|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/testbench|-sv|-work|presynth|C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/RESET_GEN/1.0.1/RESET_GEN.v|
+!s101 -O0
+!i113 1
+R5
+R9
+R6
+n@r@e@s@e@t_@g@e@n
+vRESET_GEN_C0
+2C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C0/RESET_GEN_C0.v
+R1
+Z13 !s110 1785469706
+!i10b 1
+!s100 JbE=[^<7hofna<i]Elbcl3
+IFEcMmJCC0@Rc@SP`b@hj<0
+S1
+R2
+w1785345489
+8C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C0/RESET_GEN_C0.v
+FC:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C0/RESET_GEN_C0.v
+!i122 428
+R10
+R3
+R4
+r1
+!s85 0
+31
+Z14 !s108 1785469706.000000
+!s107 C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C0/RESET_GEN_C0.v|
+!s90 -reportprogress|300|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/CLK_GEN/1.0.1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/CLK_GEN_C0|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/RESET_GEN/1.0.1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C0|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/testbench|-sv|-work|presynth|C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C0/RESET_GEN_C0.v|
+!s101 -O0
+!i113 1
+R5
+R9
+R6
+n@r@e@s@e@t_@g@e@n_@c0
+vRESET_GEN_C1
+2C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C1/RESET_GEN_C1.v
+R1
+R13
+!i10b 1
+!s100 <z6:9:Z>B<nfk<PfnWaei2
+IEh_<3OWnSBBhmlzS<GeFE1
+S1
+R2
+w1785345496
+8C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C1/RESET_GEN_C1.v
+FC:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C1/RESET_GEN_C1.v
+!i122 429
+R10
+R3
+R4
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C1/RESET_GEN_C1.v|
+!s90 -reportprogress|300|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/CLK_GEN/1.0.1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/CLK_GEN_C0|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/RESET_GEN/1.0.1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C0|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/testbench|-sv|-work|presynth|C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C1/RESET_GEN_C1.v|
+!s101 -O0
+!i113 1
+R5
+R9
+R6
+n@r@e@s@e@t_@g@e@n_@c1
+vtestai
+2C:/Users/huydr/Downloads/tesst/testnew/component/work/testai/testai.v
+R1
+!s110 1785342851
+!i10b 1
+!s100 PaY?aAPB6n7?gAS>0B?2f1
+IGEeAUUN5a>dSON2B]:Yj90
+S1
+R0
+w1785342642
+8C:/Users/huydr/Downloads/tesst/testnew/component/work/testai/testai.v
+FC:/Users/huydr/Downloads/tesst/testnew/component/work/testai/testai.v
+!i122 123
+L0 9 346
+R3
+R4
+r1
+!s85 0
+31
+!s108 1785342851.000000
+!s107 C:/Users/huydr/Downloads/tesst/testnew/component/work/testai/testai.v|
+!s90 -reportprogress|300|-sv|-work|presynth|C:/Users/huydr/Downloads/tesst/testnew/component/work/testai/testai.v|
+!s101 -O0
+!i113 1
+R5
+R6
+vtestbench
+2C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/testbench/testbench.v
+R1
+R13
+!i10b 1
+!s100 H:d=;YGYAJKBNaKc7bWR=2
+I66Q>jhJ[d?KPKSE7:TUlg0
+S1
+R2
+w1785469671
+8C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/testbench/testbench.v
+FC:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/testbench/testbench.v
+!i122 430
+R12
+R3
+R4
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/testbench/testbench.v|
+!s90 -reportprogress|300|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/CLK_GEN/1.0.1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/CLK_GEN_C0|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/Actel/Simulation/RESET_GEN/1.0.1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C0|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/RESET_GEN_C1|+incdir+C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/testbench|-sv|-work|presynth|C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/testbench/testbench.v|
+!s101 -O0
+!i113 1
+R5
+R9
+R6

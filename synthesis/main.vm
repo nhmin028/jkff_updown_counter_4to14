@@ -1,0 +1,1422 @@
+//
+// Written by Synplify Pro 
+// Product Version "V-2023.09M-5"
+// Program "Synplify Pro", Mapper "map202309act, Build 395R"
+// Thu Jul 30 13:29:20 2026
+//
+// Source file index table:
+// Object locations will have the form <file>:<line>
+// file 0 "\c:\microchip\libero_soc_2025.1\libero_soc\synplify_pro\lib\generic\acg5.v "
+// file 1 "\c:\microchip\libero_soc_2025.1\libero_soc\synplify_pro\lib\vlog\hypermods.v "
+// file 2 "\c:\microchip\libero_soc_2025.1\libero_soc\synplify_pro\lib\vlog\scemi_objects.v "
+// file 3 "\c:\microchip\libero_soc_2025.1\libero_soc\synplify_pro\lib\vlog\scemi_pipes.svh "
+// file 4 "\c:\users\huydr\downloads\backup\backup\component\syn_comps.v "
+// file 5 "\c:\users\huydr\downloads\backup\backup\hdl\buffer.v "
+// file 6 "\c:\users\huydr\downloads\backup\backup\hdl\clock_divider.v "
+// file 7 "\c:\users\huydr\downloads\backup\backup\hdl\jkff.v "
+// file 8 "\c:\users\huydr\downloads\backup\backup\hdl\rst1jkff.v "
+// file 9 "\c:\users\huydr\downloads\backup\backup\component\work\main\main.v "
+// file 10 "\c:\users\huydr\downloads\backup\backup\component\mss_syn_comps.v "
+// file 11 "\c:\microchip\libero_soc_2025.1\libero_soc\synplify_pro\lib\nlconst.dat "
+// file 12 "\c:\users\huydr\downloads\backup\backup\designer\main\synthesis.fdc "
+
+`timescale 100 ps/100 ps
+module chiatanso (
+  clk,
+  rst_n_c,
+  chiatanso_0_clk_out
+)
+;
+input clk ;
+input rst_n_c ;
+output chiatanso_0_clk_out ;
+wire clk ;
+wire rst_n_c ;
+wire chiatanso_0_clk_out ;
+wire [25:0] counter_Z;
+wire [0:0] counter_i;
+wire [24:6] counter_3_Z;
+wire chiatanso_0_clk_out_i ;
+wire VCC ;
+wire GND ;
+wire un3_counter_cry_5_S ;
+wire un3_counter_cry_4_S ;
+wire un3_counter_cry_3_S ;
+wire un3_counter_cry_2_S ;
+wire un3_counter_cry_1_S ;
+wire N_1 ;
+wire counter8_Z ;
+wire un3_counter_cry_17_S ;
+wire un3_counter_cry_15_S ;
+wire un3_counter_cry_10_S ;
+wire un3_counter_cry_9_S ;
+wire un3_counter_cry_8_S ;
+wire un3_counter_cry_7_S ;
+wire un3_counter_s_25_S ;
+wire un3_counter_cry_23_S ;
+wire un3_counter_s_1_33_FCO ;
+wire un3_counter_s_1_33_S ;
+wire un3_counter_s_1_33_Y ;
+wire un3_counter_cry_1_Z ;
+wire un3_counter_cry_1_Y ;
+wire un3_counter_cry_2_Z ;
+wire un3_counter_cry_2_Y ;
+wire un3_counter_cry_3_Z ;
+wire un3_counter_cry_3_Y ;
+wire un3_counter_cry_4_Z ;
+wire un3_counter_cry_4_Y ;
+wire un3_counter_cry_5_Z ;
+wire un3_counter_cry_5_Y ;
+wire un3_counter_cry_6_Z ;
+wire un3_counter_cry_6_S ;
+wire un3_counter_cry_6_Y ;
+wire un3_counter_cry_7_Z ;
+wire un3_counter_cry_7_Y ;
+wire un3_counter_cry_8_Z ;
+wire un3_counter_cry_8_Y ;
+wire un3_counter_cry_9_Z ;
+wire un3_counter_cry_9_Y ;
+wire un3_counter_cry_10_Z ;
+wire un3_counter_cry_10_Y ;
+wire un3_counter_cry_11_Z ;
+wire un3_counter_cry_11_S ;
+wire un3_counter_cry_11_Y ;
+wire un3_counter_cry_12_Z ;
+wire un3_counter_cry_12_S ;
+wire un3_counter_cry_12_Y ;
+wire un3_counter_cry_13_Z ;
+wire un3_counter_cry_13_S ;
+wire un3_counter_cry_13_Y ;
+wire un3_counter_cry_14_Z ;
+wire un3_counter_cry_14_S ;
+wire un3_counter_cry_14_Y ;
+wire un3_counter_cry_15_Z ;
+wire un3_counter_cry_15_Y ;
+wire un3_counter_cry_16_Z ;
+wire un3_counter_cry_16_S ;
+wire un3_counter_cry_16_Y ;
+wire un3_counter_cry_17_Z ;
+wire un3_counter_cry_17_Y ;
+wire un3_counter_cry_18_Z ;
+wire un3_counter_cry_18_S ;
+wire un3_counter_cry_18_Y ;
+wire un3_counter_cry_19_Z ;
+wire un3_counter_cry_19_S ;
+wire un3_counter_cry_19_Y ;
+wire un3_counter_cry_20_Z ;
+wire un3_counter_cry_20_S ;
+wire un3_counter_cry_20_Y ;
+wire un3_counter_cry_21_Z ;
+wire un3_counter_cry_21_S ;
+wire un3_counter_cry_21_Y ;
+wire un3_counter_cry_22_Z ;
+wire un3_counter_cry_22_S ;
+wire un3_counter_cry_22_Y ;
+wire un3_counter_cry_23_Z ;
+wire un3_counter_cry_23_Y ;
+wire un3_counter_s_25_FCO ;
+wire un3_counter_s_25_Y ;
+wire un3_counter_cry_24_Z ;
+wire un3_counter_cry_24_S ;
+wire un3_counter_cry_24_Y ;
+wire counter8_12_Z ;
+wire counter8_18_Z ;
+wire counter8_17_Z ;
+wire counter8_16_Z ;
+wire counter8_15_Z ;
+wire counter8_14_Z ;
+wire counter8_13_Z ;
+wire counter8_23_Z ;
+  CFG1 \counter_RNO[0]  (
+	.A(counter_Z[0]),
+	.Y(counter_i[0])
+);
+defparam \counter_RNO[0] .INIT=2'h1;
+  CFG1 clk_out_RNO (
+	.A(chiatanso_0_clk_out),
+	.Y(chiatanso_0_clk_out_i)
+);
+defparam clk_out_RNO.INIT=2'h1;
+// @6:9
+  SLE \counter[6]  (
+	.Q(counter_Z[6]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(counter_3_Z[6]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[5]  (
+	.Q(counter_Z[5]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(un3_counter_cry_5_S),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[4]  (
+	.Q(counter_Z[4]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(un3_counter_cry_4_S),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[3]  (
+	.Q(counter_Z[3]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(un3_counter_cry_3_S),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[2]  (
+	.Q(counter_Z[2]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(un3_counter_cry_2_S),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[1]  (
+	.Q(counter_Z[1]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(un3_counter_cry_1_S),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[0]  (
+	.Q(counter_Z[0]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(counter_i[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE clk_out (
+	.Q(N_1),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(chiatanso_0_clk_out_i),
+	.EN(counter8_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[21]  (
+	.Q(counter_Z[21]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(counter_3_Z[21]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[20]  (
+	.Q(counter_Z[20]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(counter_3_Z[20]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[19]  (
+	.Q(counter_Z[19]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(counter_3_Z[19]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[18]  (
+	.Q(counter_Z[18]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(counter_3_Z[18]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[17]  (
+	.Q(counter_Z[17]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(un3_counter_cry_17_S),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[16]  (
+	.Q(counter_Z[16]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(counter_3_Z[16]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[15]  (
+	.Q(counter_Z[15]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(un3_counter_cry_15_S),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[14]  (
+	.Q(counter_Z[14]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(counter_3_Z[14]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[13]  (
+	.Q(counter_Z[13]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(counter_3_Z[13]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[12]  (
+	.Q(counter_Z[12]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(counter_3_Z[12]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[11]  (
+	.Q(counter_Z[11]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(counter_3_Z[11]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[10]  (
+	.Q(counter_Z[10]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(un3_counter_cry_10_S),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[9]  (
+	.Q(counter_Z[9]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(un3_counter_cry_9_S),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[8]  (
+	.Q(counter_Z[8]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(un3_counter_cry_8_S),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[7]  (
+	.Q(counter_Z[7]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(un3_counter_cry_7_S),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[25]  (
+	.Q(counter_Z[25]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(un3_counter_s_25_S),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[24]  (
+	.Q(counter_Z[24]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(counter_3_Z[24]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[23]  (
+	.Q(counter_Z[23]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(un3_counter_cry_23_S),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:9
+  SLE \counter[22]  (
+	.Q(counter_Z[22]),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(clk),
+	.D(counter_3_Z[22]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @6:19
+  ARI1 un3_counter_s_1_33 (
+	.FCO(un3_counter_s_1_33_FCO),
+	.S(un3_counter_s_1_33_S),
+	.Y(un3_counter_s_1_33_Y),
+	.B(counter_Z[0]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(VCC)
+);
+defparam un3_counter_s_1_33.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_1 (
+	.FCO(un3_counter_cry_1_Z),
+	.S(un3_counter_cry_1_S),
+	.Y(un3_counter_cry_1_Y),
+	.B(counter_Z[1]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_s_1_33_FCO)
+);
+defparam un3_counter_cry_1.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_2 (
+	.FCO(un3_counter_cry_2_Z),
+	.S(un3_counter_cry_2_S),
+	.Y(un3_counter_cry_2_Y),
+	.B(counter_Z[2]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_1_Z)
+);
+defparam un3_counter_cry_2.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_3 (
+	.FCO(un3_counter_cry_3_Z),
+	.S(un3_counter_cry_3_S),
+	.Y(un3_counter_cry_3_Y),
+	.B(counter_Z[3]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_2_Z)
+);
+defparam un3_counter_cry_3.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_4 (
+	.FCO(un3_counter_cry_4_Z),
+	.S(un3_counter_cry_4_S),
+	.Y(un3_counter_cry_4_Y),
+	.B(counter_Z[4]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_3_Z)
+);
+defparam un3_counter_cry_4.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_5 (
+	.FCO(un3_counter_cry_5_Z),
+	.S(un3_counter_cry_5_S),
+	.Y(un3_counter_cry_5_Y),
+	.B(counter_Z[5]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_4_Z)
+);
+defparam un3_counter_cry_5.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_6 (
+	.FCO(un3_counter_cry_6_Z),
+	.S(un3_counter_cry_6_S),
+	.Y(un3_counter_cry_6_Y),
+	.B(counter_Z[6]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_5_Z)
+);
+defparam un3_counter_cry_6.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_7 (
+	.FCO(un3_counter_cry_7_Z),
+	.S(un3_counter_cry_7_S),
+	.Y(un3_counter_cry_7_Y),
+	.B(counter_Z[7]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_6_Z)
+);
+defparam un3_counter_cry_7.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_8 (
+	.FCO(un3_counter_cry_8_Z),
+	.S(un3_counter_cry_8_S),
+	.Y(un3_counter_cry_8_Y),
+	.B(counter_Z[8]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_7_Z)
+);
+defparam un3_counter_cry_8.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_9 (
+	.FCO(un3_counter_cry_9_Z),
+	.S(un3_counter_cry_9_S),
+	.Y(un3_counter_cry_9_Y),
+	.B(counter_Z[9]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_8_Z)
+);
+defparam un3_counter_cry_9.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_10 (
+	.FCO(un3_counter_cry_10_Z),
+	.S(un3_counter_cry_10_S),
+	.Y(un3_counter_cry_10_Y),
+	.B(counter_Z[10]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_9_Z)
+);
+defparam un3_counter_cry_10.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_11 (
+	.FCO(un3_counter_cry_11_Z),
+	.S(un3_counter_cry_11_S),
+	.Y(un3_counter_cry_11_Y),
+	.B(counter_Z[11]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_10_Z)
+);
+defparam un3_counter_cry_11.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_12 (
+	.FCO(un3_counter_cry_12_Z),
+	.S(un3_counter_cry_12_S),
+	.Y(un3_counter_cry_12_Y),
+	.B(counter_Z[12]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_11_Z)
+);
+defparam un3_counter_cry_12.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_13 (
+	.FCO(un3_counter_cry_13_Z),
+	.S(un3_counter_cry_13_S),
+	.Y(un3_counter_cry_13_Y),
+	.B(counter_Z[13]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_12_Z)
+);
+defparam un3_counter_cry_13.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_14 (
+	.FCO(un3_counter_cry_14_Z),
+	.S(un3_counter_cry_14_S),
+	.Y(un3_counter_cry_14_Y),
+	.B(counter_Z[14]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_13_Z)
+);
+defparam un3_counter_cry_14.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_15 (
+	.FCO(un3_counter_cry_15_Z),
+	.S(un3_counter_cry_15_S),
+	.Y(un3_counter_cry_15_Y),
+	.B(counter_Z[15]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_14_Z)
+);
+defparam un3_counter_cry_15.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_16 (
+	.FCO(un3_counter_cry_16_Z),
+	.S(un3_counter_cry_16_S),
+	.Y(un3_counter_cry_16_Y),
+	.B(counter_Z[16]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_15_Z)
+);
+defparam un3_counter_cry_16.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_17 (
+	.FCO(un3_counter_cry_17_Z),
+	.S(un3_counter_cry_17_S),
+	.Y(un3_counter_cry_17_Y),
+	.B(counter_Z[17]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_16_Z)
+);
+defparam un3_counter_cry_17.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_18 (
+	.FCO(un3_counter_cry_18_Z),
+	.S(un3_counter_cry_18_S),
+	.Y(un3_counter_cry_18_Y),
+	.B(counter_Z[18]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_17_Z)
+);
+defparam un3_counter_cry_18.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_19 (
+	.FCO(un3_counter_cry_19_Z),
+	.S(un3_counter_cry_19_S),
+	.Y(un3_counter_cry_19_Y),
+	.B(counter_Z[19]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_18_Z)
+);
+defparam un3_counter_cry_19.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_20 (
+	.FCO(un3_counter_cry_20_Z),
+	.S(un3_counter_cry_20_S),
+	.Y(un3_counter_cry_20_Y),
+	.B(counter_Z[20]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_19_Z)
+);
+defparam un3_counter_cry_20.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_21 (
+	.FCO(un3_counter_cry_21_Z),
+	.S(un3_counter_cry_21_S),
+	.Y(un3_counter_cry_21_Y),
+	.B(counter_Z[21]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_20_Z)
+);
+defparam un3_counter_cry_21.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_22 (
+	.FCO(un3_counter_cry_22_Z),
+	.S(un3_counter_cry_22_S),
+	.Y(un3_counter_cry_22_Y),
+	.B(counter_Z[22]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_21_Z)
+);
+defparam un3_counter_cry_22.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_23 (
+	.FCO(un3_counter_cry_23_Z),
+	.S(un3_counter_cry_23_S),
+	.Y(un3_counter_cry_23_Y),
+	.B(counter_Z[23]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_22_Z)
+);
+defparam un3_counter_cry_23.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_s_25 (
+	.FCO(un3_counter_s_25_FCO),
+	.S(un3_counter_s_25_S),
+	.Y(un3_counter_s_25_Y),
+	.B(counter_Z[25]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_24_Z)
+);
+defparam un3_counter_s_25.INIT=20'h4AA00;
+// @6:19
+  ARI1 un3_counter_cry_24 (
+	.FCO(un3_counter_cry_24_Z),
+	.S(un3_counter_cry_24_S),
+	.Y(un3_counter_cry_24_Y),
+	.B(counter_Z[24]),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(un3_counter_cry_23_Z)
+);
+defparam un3_counter_cry_24.INIT=20'h4AA00;
+// @6:14
+  CFG2 counter8_12 (
+	.A(counter_Z[15]),
+	.B(counter_Z[17]),
+	.Y(counter8_12_Z)
+);
+defparam counter8_12.INIT=4'h1;
+// @6:14
+  CFG4 counter8_18 (
+	.A(counter_Z[10]),
+	.B(counter_Z[9]),
+	.C(counter_Z[8]),
+	.D(counter_Z[7]),
+	.Y(counter8_18_Z)
+);
+defparam counter8_18.INIT=16'h0001;
+// @6:14
+  CFG4 counter8_17 (
+	.A(counter_Z[25]),
+	.B(counter_Z[24]),
+	.C(counter_Z[23]),
+	.D(counter_Z[6]),
+	.Y(counter8_17_Z)
+);
+defparam counter8_17.INIT=16'h0004;
+// @6:14
+  CFG4 counter8_16 (
+	.A(counter_Z[22]),
+	.B(counter_Z[21]),
+	.C(counter_Z[20]),
+	.D(counter_Z[19]),
+	.Y(counter8_16_Z)
+);
+defparam counter8_16.INIT=16'h8000;
+// @6:14
+  CFG4 counter8_15 (
+	.A(counter_Z[18]),
+	.B(counter_Z[16]),
+	.C(counter_Z[14]),
+	.D(counter_Z[13]),
+	.Y(counter8_15_Z)
+);
+defparam counter8_15.INIT=16'h8000;
+// @6:14
+  CFG4 counter8_14 (
+	.A(counter_Z[12]),
+	.B(counter_Z[11]),
+	.C(counter_Z[5]),
+	.D(counter_Z[4]),
+	.Y(counter8_14_Z)
+);
+defparam counter8_14.INIT=16'h8000;
+// @6:14
+  CFG4 counter8_13 (
+	.A(counter_Z[3]),
+	.B(counter_Z[2]),
+	.C(counter_Z[1]),
+	.D(counter_Z[0]),
+	.Y(counter8_13_Z)
+);
+defparam counter8_13.INIT=16'h8000;
+// @6:14
+  CFG4 counter8_23 (
+	.A(counter8_14_Z),
+	.B(counter8_17_Z),
+	.C(counter8_16_Z),
+	.D(counter8_15_Z),
+	.Y(counter8_23_Z)
+);
+defparam counter8_23.INIT=16'h8000;
+// @6:14
+  CFG4 counter8 (
+	.A(counter8_18_Z),
+	.B(counter8_12_Z),
+	.C(counter8_13_Z),
+	.D(counter8_23_Z),
+	.Y(counter8_Z)
+);
+defparam counter8.INIT=16'h8000;
+// @6:10
+  CFG2 \counter_3[22]  (
+	.A(counter8_Z),
+	.B(un3_counter_cry_22_S),
+	.Y(counter_3_Z[22])
+);
+defparam \counter_3[22] .INIT=4'h4;
+// @6:10
+  CFG2 \counter_3[21]  (
+	.A(counter8_Z),
+	.B(un3_counter_cry_21_S),
+	.Y(counter_3_Z[21])
+);
+defparam \counter_3[21] .INIT=4'h4;
+// @6:10
+  CFG2 \counter_3[20]  (
+	.A(counter8_Z),
+	.B(un3_counter_cry_20_S),
+	.Y(counter_3_Z[20])
+);
+defparam \counter_3[20] .INIT=4'h4;
+// @6:10
+  CFG2 \counter_3[19]  (
+	.A(counter8_Z),
+	.B(un3_counter_cry_19_S),
+	.Y(counter_3_Z[19])
+);
+defparam \counter_3[19] .INIT=4'h4;
+// @6:10
+  CFG2 \counter_3[18]  (
+	.A(counter8_Z),
+	.B(un3_counter_cry_18_S),
+	.Y(counter_3_Z[18])
+);
+defparam \counter_3[18] .INIT=4'h4;
+// @6:10
+  CFG2 \counter_3[14]  (
+	.A(counter8_Z),
+	.B(un3_counter_cry_14_S),
+	.Y(counter_3_Z[14])
+);
+defparam \counter_3[14] .INIT=4'h4;
+// @6:10
+  CFG2 \counter_3[13]  (
+	.A(counter8_Z),
+	.B(un3_counter_cry_13_S),
+	.Y(counter_3_Z[13])
+);
+defparam \counter_3[13] .INIT=4'h4;
+// @6:10
+  CFG2 \counter_3[12]  (
+	.A(counter8_Z),
+	.B(un3_counter_cry_12_S),
+	.Y(counter_3_Z[12])
+);
+defparam \counter_3[12] .INIT=4'h4;
+// @6:10
+  CFG2 \counter_3[11]  (
+	.A(counter8_Z),
+	.B(un3_counter_cry_11_S),
+	.Y(counter_3_Z[11])
+);
+defparam \counter_3[11] .INIT=4'h4;
+// @6:10
+  CFG2 \counter_3[24]  (
+	.A(counter8_Z),
+	.B(un3_counter_cry_24_S),
+	.Y(counter_3_Z[24])
+);
+defparam \counter_3[24] .INIT=4'h4;
+// @6:10
+  CFG2 \counter_3[16]  (
+	.A(counter8_Z),
+	.B(un3_counter_cry_16_S),
+	.Y(counter_3_Z[16])
+);
+defparam \counter_3[16] .INIT=4'h4;
+// @6:10
+  CFG2 \counter_3[6]  (
+	.A(counter8_Z),
+	.B(un3_counter_cry_6_S),
+	.Y(counter_3_Z[6])
+);
+defparam \counter_3[6] .INIT=4'h4;
+//@9:137
+// @9:137
+  CLKINT N_1_inferred_clock_RNIER5C2 (
+	.Y(chiatanso_0_clk_out),
+	.A(N_1)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* chiatanso */
+
+module jk_ff_2 (
+  OR3_1_Y,
+  chiatanso_0_clk_out,
+  rst_n_c,
+  Q_0_c
+)
+;
+input OR3_1_Y ;
+input chiatanso_0_clk_out ;
+input rst_n_c ;
+output Q_0_c ;
+wire OR3_1_Y ;
+wire chiatanso_0_clk_out ;
+wire rst_n_c ;
+wire Q_0_c ;
+wire VCC ;
+wire Q_3 ;
+wire GND ;
+// @7:9
+  SLE Q (
+	.Q(Q_0_c),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(chiatanso_0_clk_out),
+	.D(Q_3),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @9:146
+  CFG2 Q_RNO (
+	.A(OR3_1_Y),
+	.B(Q_0_c),
+	.Y(Q_3)
+);
+defparam Q_RNO.INIT=4'h2;
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* jk_ff_2 */
+
+module jk_ff (
+  OR2_0_0_1_Y,
+  OR3_0_Y,
+  chiatanso_0_clk_out,
+  rst_n_c,
+  Q_1_c
+)
+;
+input OR2_0_0_1_Y ;
+input OR3_0_Y ;
+input chiatanso_0_clk_out ;
+input rst_n_c ;
+output Q_1_c ;
+wire OR2_0_0_1_Y ;
+wire OR3_0_Y ;
+wire chiatanso_0_clk_out ;
+wire rst_n_c ;
+wire Q_1_c ;
+wire VCC ;
+wire Q_3 ;
+wire Q7_i_Z ;
+wire GND ;
+// @7:9
+  SLE Q (
+	.Q(Q_1_c),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(chiatanso_0_clk_out),
+	.D(Q_3),
+	.EN(Q7_i_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @7:13
+  CFG3 Q_3_f0 (
+	.A(OR3_0_Y),
+	.B(Q_1_c),
+	.C(OR2_0_0_1_Y),
+	.Y(Q_3)
+);
+defparam Q_3_f0.INIT=8'h70;
+// @7:9
+  CFG2 Q7_i (
+	.A(OR3_0_Y),
+	.B(OR2_0_0_1_Y),
+	.Y(Q7_i_Z)
+);
+defparam Q7_i.INIT=4'hE;
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* jk_ff */
+
+module jk_ff_0 (
+  OR2_0_0_Y,
+  OR2_0_Y,
+  chiatanso_0_clk_out,
+  rst_n_c,
+  Q_3_c
+)
+;
+input OR2_0_0_Y ;
+input OR2_0_Y ;
+input chiatanso_0_clk_out ;
+input rst_n_c ;
+output Q_3_c ;
+wire OR2_0_0_Y ;
+wire OR2_0_Y ;
+wire chiatanso_0_clk_out ;
+wire rst_n_c ;
+wire Q_3_c ;
+wire VCC ;
+wire Q_3 ;
+wire Q7_i_Z ;
+wire GND ;
+// @7:9
+  SLE Q (
+	.Q(Q_3_c),
+	.ADn(VCC),
+	.ALn(rst_n_c),
+	.CLK(chiatanso_0_clk_out),
+	.D(Q_3),
+	.EN(Q7_i_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @7:13
+  CFG3 Q_3_f0 (
+	.A(OR2_0_Y),
+	.B(Q_3_c),
+	.C(OR2_0_0_Y),
+	.Y(Q_3)
+);
+defparam Q_3_f0.INIT=8'h2A;
+// @7:9
+  CFG2 Q7_i (
+	.A(OR2_0_Y),
+	.B(OR2_0_0_Y),
+	.Y(Q7_i_Z)
+);
+defparam Q7_i.INIT=4'hE;
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* jk_ff_0 */
+
+module jkff_rst1 (
+  OR2_0_0_0_Y,
+  OR2_0_Y,
+  chiatanso_0_clk_out,
+  rst_n_c,
+  Q_2_c
+)
+;
+input OR2_0_0_0_Y ;
+input OR2_0_Y ;
+input chiatanso_0_clk_out ;
+input rst_n_c ;
+output Q_2_c ;
+wire OR2_0_0_0_Y ;
+wire OR2_0_Y ;
+wire chiatanso_0_clk_out ;
+wire rst_n_c ;
+wire Q_2_c ;
+wire GND ;
+wire Q_3 ;
+wire Q7_i_Z ;
+wire VCC ;
+// @8:9
+  SLE Q (
+	.Q(Q_2_c),
+	.ADn(GND),
+	.ALn(rst_n_c),
+	.CLK(chiatanso_0_clk_out),
+	.D(Q_3),
+	.EN(Q7_i_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @8:13
+  CFG3 Q_3_f0 (
+	.A(Q_2_c),
+	.B(OR2_0_Y),
+	.C(OR2_0_0_0_Y),
+	.Y(Q_3)
+);
+defparam Q_3_f0.INIT=8'h4C;
+// @8:9
+  CFG2 Q7_i (
+	.A(OR2_0_0_0_Y),
+	.B(OR2_0_Y),
+	.Y(Q7_i_Z)
+);
+defparam Q7_i.INIT=4'hE;
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* jkff_rst1 */
+
+module main (
+  clk,
+  rst_n,
+  x_input,
+  Q_0,
+  Q_1,
+  Q_2,
+  Q_3
+)
+;
+input clk ;
+input rst_n ;
+input x_input ;
+output Q_0 ;
+output Q_1 ;
+output Q_2 ;
+output Q_3 ;
+wire clk ;
+wire rst_n ;
+wire x_input ;
+wire Q_0 ;
+wire Q_1 ;
+wire Q_2 ;
+wire Q_3 ;
+wire NN_1 ;
+wire AND2_0_Y ;
+wire AND2_1_Y ;
+wire AND3_0_Y ;
+wire AND3_0_0_Y ;
+wire chiatanso_0_clk_out ;
+wire OR3_1_Y ;
+wire VCC ;
+wire NAND2_0_Y_0 ;
+wire NOR2_0_Y ;
+wire NOR3_0_Y ;
+wire NAND2_0_Y ;
+wire NOR4_0_Y ;
+wire NOR4_1_Y ;
+wire XOR2_0_Y ;
+wire XOR2_1_Y ;
+wire GND ;
+wire OR2_0_Y ;
+wire OR2_0_0_0_Y ;
+wire OR2_0_0_Y ;
+wire OR2_0_0_1_Y ;
+wire OR3_0_Y ;
+wire clk_ibuf_Z ;
+wire rst_n_c ;
+wire x_input_c ;
+wire Q_0_c ;
+wire Q_1_c ;
+wire Q_2_c ;
+wire Q_3_c ;
+// @9:24
+  INBUF clk_ibuf (
+	.Y(clk_ibuf_Z),
+	.PAD(clk)
+);
+// @9:25
+  INBUF rst_n_ibuf (
+	.Y(rst_n_c),
+	.PAD(rst_n)
+);
+// @9:26
+  INBUF x_input_ibuf (
+	.Y(x_input_c),
+	.PAD(x_input)
+);
+// @9:30
+  OUTBUF Q_0_obuf (
+	.PAD(Q_0),
+	.D(Q_0_c)
+);
+// @9:31
+  OUTBUF Q_1_obuf (
+	.PAD(Q_1),
+	.D(Q_1_c)
+);
+// @9:32
+  OUTBUF Q_2_obuf (
+	.PAD(Q_2),
+	.D(Q_2_c)
+);
+// @9:33
+  OUTBUF Q_3_obuf (
+	.PAD(Q_3),
+	.D(Q_3_c)
+);
+  CLKINT I_1 (
+	.Y(NN_1),
+	.A(clk_ibuf_Z)
+);
+// @9:314
+  XOR2 XOR2_1 (
+	.Y(XOR2_1_Y),
+	.A(x_input_c),
+	.B(Q_3_c)
+);
+// @9:305
+  XOR2 XOR2_0 (
+	.Y(XOR2_0_Y),
+	.A(x_input_c),
+	.B(Q_1_c)
+);
+// @9:296
+  NAND2 q3_bu (
+	.Y(NAND2_0_Y),
+	.A(Q_3_c),
+	.B(Q_3_c)
+);
+// @9:286
+  OR3 OR3_1 (
+	.Y(OR3_1_Y),
+	.A(XOR2_0_Y),
+	.B(XOR2_1_Y),
+	.C(NAND2_0_Y_0)
+);
+// @9:276
+  OR3 OR3_0 (
+	.Y(OR3_0_Y),
+	.A(NOR2_0_Y),
+	.B(AND2_0_Y),
+	.C(AND2_1_Y)
+);
+// @9:267
+  OR2 OR2_0_0_1 (
+	.Y(OR2_0_0_1_Y),
+	.A(NOR2_0_Y),
+	.B(AND2_0_Y)
+);
+// @9:258
+  OR2 OR2_0_0_0 (
+	.Y(OR2_0_0_0_Y),
+	.A(AND3_0_Y),
+	.B(NOR4_0_Y)
+);
+// @9:249
+  OR2 OR2_0_0 (
+	.Y(OR2_0_0_Y),
+	.A(AND3_0_0_Y),
+	.B(NOR4_1_Y)
+);
+// @9:240
+  OR2 OR2_0 (
+	.Y(OR2_0_Y),
+	.A(NOR3_0_Y),
+	.B(AND3_0_Y)
+);
+// @9:229
+  NOR4 NOR4_1 (
+	.Y(NOR4_1_Y),
+	.A(x_input_c),
+	.B(Q_0_c),
+	.C(Q_1_c),
+	.D(Q_2_c)
+);
+// @9:218
+  NOR4 NOR4_0 (
+	.Y(NOR4_0_Y),
+	.A(x_input_c),
+	.B(Q_1_c),
+	.C(Q_0_c),
+	.D(NAND2_0_Y)
+);
+// @9:208
+  NOR3 NOR3_0 (
+	.Y(NOR3_0_Y),
+	.A(x_input_c),
+	.B(Q_0_c),
+	.C(Q_1_c)
+);
+// @9:199
+  NOR2 NOR2_0 (
+	.Y(NOR2_0_Y),
+	.A(x_input_c),
+	.B(Q_0_c)
+);
+// @9:190
+  NAND2 NAND2_0 (
+	.Y(NAND2_0_Y_0),
+	.A(Q_2_c),
+	.B(Q_2_c)
+);
+// @9:119
+  AND3 AND3_0_0 (
+	.Y(AND3_0_0_Y),
+	.A(x_input_c),
+	.B(Q_1_c),
+	.C(Q_2_c)
+);
+// @9:109
+  AND3 AND3_0 (
+	.Y(AND3_0_Y),
+	.A(x_input_c),
+	.B(Q_1_c),
+	.C(Q_0_c)
+);
+// @9:100
+  AND2 AND2_1 (
+	.Y(AND2_1_Y),
+	.A(Q_3_c),
+	.B(Q_2_c)
+);
+// @9:91
+  AND2 AND2_0 (
+	.Y(AND2_0_Y),
+	.A(x_input_c),
+	.B(Q_0_c)
+);
+// @9:137
+  chiatanso chiatanso_0 (
+	.clk(NN_1),
+	.rst_n_c(rst_n_c),
+	.chiatanso_0_clk_out(chiatanso_0_clk_out)
+);
+// @9:146
+  jk_ff_2 jk_ff_0 (
+	.OR3_1_Y(OR3_1_Y),
+	.chiatanso_0_clk_out(chiatanso_0_clk_out),
+	.rst_n_c(rst_n_c),
+	.Q_0_c(Q_0_c)
+);
+// @9:157
+  jk_ff jk_ff_0_0 (
+	.OR2_0_0_1_Y(OR2_0_0_1_Y),
+	.OR3_0_Y(OR3_0_Y),
+	.chiatanso_0_clk_out(chiatanso_0_clk_out),
+	.rst_n_c(rst_n_c),
+	.Q_1_c(Q_1_c)
+);
+// @9:168
+  jk_ff_0 jk_ff_0_0_0 (
+	.OR2_0_0_Y(OR2_0_0_Y),
+	.OR2_0_Y(OR2_0_Y),
+	.chiatanso_0_clk_out(chiatanso_0_clk_out),
+	.rst_n_c(rst_n_c),
+	.Q_3_c(Q_3_c)
+);
+// @9:179
+  jkff_rst1 jkff_rst1_0 (
+	.OR2_0_0_0_Y(OR2_0_0_0_Y),
+	.OR2_0_Y(OR2_0_Y),
+	.chiatanso_0_clk_out(chiatanso_0_clk_out),
+	.rst_n_c(rst_n_c),
+	.Q_2_c(Q_2_c)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* main */
+

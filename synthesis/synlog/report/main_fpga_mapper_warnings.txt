@@ -1,0 +1,4 @@
+@W: BW156 :|Option "-name" of set_clock_groups cannot be forward-annotated; there is no equivalent option in your place-and-route tool.
+@W: BW156 :|Option "-name" of set_clock_groups cannot be forward-annotated; there is no equivalent option in your place-and-route tool.
+@W: MT420 |Found inferred clock chiatanso|N_1_inferred_clock with period 10.00ns. Please declare a user-defined clock on net chiatanso_0.N_1.
+@W: MT420 |Found inferred clock main|clk with period 10.00ns. Please declare a user-defined clock on port clk.

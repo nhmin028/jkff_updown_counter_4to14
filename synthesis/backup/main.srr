@@ -1,0 +1,890 @@
+#Build: Synplify Pro (R) V-2023.09M-5, Build 540R, Apr 29 2025
+#install: C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro
+#OS: Windows 10 or later
+#Hostname: MINH
+
+# Thu Jul 30 10:27:15 2026
+
+#Implementation: synthesis
+
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09M-5
+Install: C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro
+OS: Windows 10 or later
+Hostname: MINH
+
+Implementation : synthesis
+Synopsys HDL Compiler, Version comp202309synp1, Build 540R, Built Apr 29 2025 09:15:16, @
+
+@N|Running in 64-bit mode
+###########################################################[
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09M-5
+Install: C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro
+OS: Windows 10 or later
+Hostname: MINH
+
+Implementation : synthesis
+Synopsys Verilog Compiler, Version comp202309synp1, Build 540R, Built Apr 29 2025 09:15:16, @
+
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+
+@I::"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v" (library work)
+@I::"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\vlog\hypermods.v" (library __hyper__lib__)
+@I::"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v" (library work)
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":21:13:21:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":61:13:61:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":88:13:88:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":118:13:118:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":168:13:168:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":213:13:213:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":232:13:232:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":281:13:281:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":335:13:335:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":657:13:657:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":761:13:761:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":795:13:795:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":1059:13:1059:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":1369:13:1369:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":1396:13:1396:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":1441:13:1441:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":1474:13:1474:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":1492:13:1492:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":1518:13:1518:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":1559:13:1559:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":1581:13:1581:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":1599:13:1599:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":1616:13:1616:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":1635:13:1635:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":1652:13:1652:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":1681:13:1681:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":1712:13:1712:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":1802:13:1802:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":2026:13:2026:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":2187:13:2187:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":2203:13:2203:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":2219:13:2219:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":2235:13:2235:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":2267:13:2267:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":2648:13:2648:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":3661:13:3661:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":3732:13:3732:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":3861:13:3861:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":3879:13:3879:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":3896:13:3896:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":3911:13:3911:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":3926:13:3926:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":3953:13:3953:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":4067:13:4067:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":4098:13:4098:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":4144:13:4144:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":4255:13:4255:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":4439:13:4439:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":4480:13:4480:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":4506:13:4506:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":4523:13:4523:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":4600:13:4600:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":5364:13:5364:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":6174:13:6174:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":6283:13:6283:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":6321:13:6321:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":6394:13:6394:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":7283:13:7283:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":8340:13:8340:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":9299:13:9299:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":10035:13:10035:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":10750:13:10750:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":10784:13:10784:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":10820:13:10820:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":10867:13:10867:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":10901:13:10901:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":11767:13:11767:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":12810:13:12810:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":12822:15:12822:27|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":12831:13:12831:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":12843:13:12843:25|User defined pragma syn_black_box detected
+
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\syn_comps.v":12856:13:12856:25|User defined pragma syn_black_box detected
+
+@I::"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\hdl\buffer.v" (library work)
+@I::"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\hdl\clock_divider.v" (library work)
+@I::"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\hdl\jkff.v" (library work)
+@I::"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\hdl\rst1jkff.v" (library work)
+@I::"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\hdl\nor_5.v" (library work)
+@I::"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\work\main\main.v" (library work)
+@I::"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\MSS_syn_comps.v" (library work)
+@W: CG100 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\MSS_syn_comps.v":798:13:798:25|User defined pragma syn_black_box detected
+
+Verilog syntax check successful!
+Selecting top level module main
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":121:7:121:10|Synthesizing module AND2 in library work.
+Running optimization stage 1 on AND2 .......
+Finished optimization stage 1 on AND2 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 99MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":151:7:151:10|Synthesizing module AND3 in library work.
+Running optimization stage 1 on AND3 .......
+Finished optimization stage 1 on AND3 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 99MB)
+@N: CG364 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\hdl\buffer.v":1:7:1:14|Synthesizing module buffer_x in library work.
+Running optimization stage 1 on buffer_x .......
+Finished optimization stage 1 on buffer_x (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+@N: CG364 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\hdl\clock_divider.v":1:7:1:15|Synthesizing module chiatanso in library work.
+Running optimization stage 1 on chiatanso .......
+Finished optimization stage 1 on chiatanso (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+@N: CG364 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\hdl\jkff.v":1:7:1:11|Synthesizing module jk_ff in library work.
+@N: CG179 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\hdl\jkff.v":14:24:14:24|Removing redundant assignment.
+Running optimization stage 1 on jk_ff .......
+Finished optimization stage 1 on jk_ff (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+@N: CG364 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\hdl\rst1jkff.v":1:7:1:15|Synthesizing module jkff_rst1 in library work.
+@N: CG179 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\hdl\rst1jkff.v":14:24:14:24|Removing redundant assignment.
+Running optimization stage 1 on jkff_rst1 .......
+Finished optimization stage 1 on jkff_rst1 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":127:7:127:11|Synthesizing module NAND2 in library work.
+Running optimization stage 1 on NAND2 .......
+Finished optimization stage 1 on NAND2 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":139:7:139:10|Synthesizing module NOR2 in library work.
+Running optimization stage 1 on NOR2 .......
+Finished optimization stage 1 on NOR2 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":169:7:169:10|Synthesizing module NOR3 in library work.
+Running optimization stage 1 on NOR3 .......
+Finished optimization stage 1 on NOR3 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":205:7:205:10|Synthesizing module NOR4 in library work.
+Running optimization stage 1 on NOR4 .......
+Finished optimization stage 1 on NOR4 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+@N: CG364 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\hdl\nor_5.v":1:7:1:16|Synthesizing module nor_5input in library work.
+Running optimization stage 1 on nor_5input .......
+Finished optimization stage 1 on nor_5input (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":133:7:133:9|Synthesizing module OR2 in library work.
+Running optimization stage 1 on OR2 .......
+Finished optimization stage 1 on OR2 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":163:7:163:9|Synthesizing module OR3 in library work.
+Running optimization stage 1 on OR3 .......
+Finished optimization stage 1 on OR3 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+@N: CG364 :"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":145:7:145:10|Synthesizing module XOR2 in library work.
+Running optimization stage 1 on XOR2 .......
+Finished optimization stage 1 on XOR2 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+@N: CG364 :"C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\component\work\main\main.v":9:7:9:10|Synthesizing module main in library work.
+Running optimization stage 1 on main .......
+Finished optimization stage 1 on main (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+Running optimization stage 2 on main .......
+Finished optimization stage 2 on main (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+Running optimization stage 2 on XOR2 .......
+Finished optimization stage 2 on XOR2 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+Running optimization stage 2 on OR3 .......
+Finished optimization stage 2 on OR3 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+Running optimization stage 2 on OR2 .......
+Finished optimization stage 2 on OR2 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+Running optimization stage 2 on nor_5input .......
+Finished optimization stage 2 on nor_5input (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+Running optimization stage 2 on NOR4 .......
+Finished optimization stage 2 on NOR4 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+Running optimization stage 2 on NOR3 .......
+Finished optimization stage 2 on NOR3 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+Running optimization stage 2 on NOR2 .......
+Finished optimization stage 2 on NOR2 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+Running optimization stage 2 on NAND2 .......
+Finished optimization stage 2 on NAND2 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+Running optimization stage 2 on jkff_rst1 .......
+Finished optimization stage 2 on jkff_rst1 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+Running optimization stage 2 on jk_ff .......
+Finished optimization stage 2 on jk_ff (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+Running optimization stage 2 on chiatanso .......
+Finished optimization stage 2 on chiatanso (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+Running optimization stage 2 on buffer_x .......
+Finished optimization stage 2 on buffer_x (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+Running optimization stage 2 on AND3 .......
+Finished optimization stage 2 on AND3 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+Running optimization stage 2 on AND2 .......
+Finished optimization stage 2 on AND2 (CPU Time 0h:00m:00s, Memory Used current: 99MB peak: 100MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\synthesis\synwork\layer0.duruntime
+
+
+
+At c_ver Exit (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:04s; Memory used current: 99MB peak: 100MB)
+
+Process took 0h:00m:04s realtime, 0h:00m:04s cputime
+
+Process completed successfully.
+# Thu Jul 30 10:27:21 2026
+
+###########################################################]
+###########################################################[
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09M-5
+Install: C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro
+OS: Windows 10 or later
+Hostname: MINH
+
+Implementation : synthesis
+Synopsys Synopsys Netlist Linker, Version comp202309synp1, Build 540R, Built Apr 29 2025 09:15:16, @
+
+@N|Running in 64-bit mode
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 93MB peak: 93MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Thu Jul 30 10:27:21 2026
+
+###########################################################]
+
+For a summary of runtime and memory usage for all design units, please see file:
+==========================================================
+@L: C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\synthesis\synwork\main_comp.rt.csv
+
+@END
+
+At c_hdl Exit (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:04s; Memory used current: 32MB peak: 32MB)
+
+Process took 0h:00m:05s realtime, 0h:00m:04s cputime
+
+Process completed successfully.
+# Thu Jul 30 10:27:21 2026
+
+###########################################################]
+###########################################################[
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09M-5
+Install: C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro
+OS: Windows 10 or later
+Hostname: MINH
+
+Implementation : synthesis
+Synopsys Synopsys Netlist Linker, Version comp202309synp1, Build 540R, Built Apr 29 2025 09:15:16, @
+
+@N|Running in 64-bit mode
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 93MB peak: 94MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Thu Jul 30 10:27:22 2026
+
+###########################################################]
+Premap Report
+
+# Thu Jul 30 10:27:23 2026
+
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09M-5
+Install: C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro
+OS: Windows 10 or later
+Hostname: MINH
+
+Implementation : synthesis
+Synopsys Microchip Technology Pre-mapping, Version map202309act, Build 395R, Built Apr 29 2025 06:36:49, @
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 186MB peak: 186MB)
+
+
+Done reading skeleton netlist (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 191MB peak: 202MB)
+
+Reading constraint file: C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\designer\main\synthesis.fdc
+@L: C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\synthesis\main_scck.rpt 
+See clock summary report "C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\synthesis\main_scck.rpt"
+@N: MF472 |Synthesis running in Automatic Compile Point mode
+@N: MF474 |No compile point is identified in Automatic Compile Point mode
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF667 |Clock conversion disabled. (Command "set_option -fix_gated_and_generated_clocks 0" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 194MB peak: 202MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 194MB peak: 202MB)
+
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 195MB peak: 202MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 196MB peak: 202MB)
+
+NConnInternalConnection caching is on
+
+Starting HSTDM IP insertion (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 250MB peak: 251MB)
+
+
+Finished HSTDM IP insertion (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 250MB peak: 251MB)
+
+
+Started DisTri Cleanup (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 251MB peak: 251MB)
+
+
+Finished DisTri Cleanup (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 251MB peak: 251MB)
+
+
+Vector Gate Optimization Enabled: Optimizing  Partial Hanging Logic. 
+@N: BN115 :"c:\users\huydr\downloads\tesst\jkff counter bidirectional\component\work\main\main.v":130:9:130:18|Removing instance buffer_x_0 (in view: work.main(verilog)) because it does not drive other instances.
+@N: FP130 |Promoting Net clk on CLKINT  I_1 
+@N: FP130 |Promoting Net chiatanso_0.clk_out on CLKINT  I_2 
+@N: FX1184 |Applying syn_allowed_resources blockrams=308 on top level netlist main 
+
+Finished netlist restructuring (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 253MB peak: 253MB)
+
+
+
+Clock Summary
+******************
+
+          Start                            Requested     Requested     Clock        Clock          Clock
+Level     Clock                            Frequency     Period        Type         Group          Load 
+--------------------------------------------------------------------------------------------------------
+0 -       main|clk                         100.0 MHz     10.000        inferred     (multiple)     27   
+                                                                                                        
+0 -       chiatanso|N_1_inferred_clock     100.0 MHz     10.000        inferred     (multiple)     4    
+========================================================================================================
+
+
+
+Clock Load Summary
+***********************
+
+                                 Clock     Source                              Clock Pin                 Non-clock Pin                Non-clock Pin                  
+Clock                            Load      Pin                                 Seq Example               Seq Example                  Comb Example                   
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+main|clk                         27        clk(port)                           chiatanso_0.clk_out.C     -                            I_1.A(CLKINT)                  
+                                                                                                                                                                     
+chiatanso|N_1_inferred_clock     4         chiatanso_0.clk_out.Q[0](dffre)     jkff_rst1_0.Q.C           chiatanso_0.clk_out.D[0]     chiatanso_0.clk_out_2.I[0](inv)
+=====================================================================================================================================================================
+
+@W: MT530 :"c:\users\huydr\downloads\tesst\jkff counter bidirectional\hdl\jkff.v":9:0:9:5|Found inferred clock chiatanso|N_1_inferred_clock which controls 4 sequential elements including jk_ff_0.Q. This clock has no specified timing constraint which may adversely impact design performance. 
+@W: MT530 :"c:\users\huydr\downloads\tesst\jkff counter bidirectional\hdl\clock_divider.v":9:4:9:9|Found inferred clock main|clk which controls 27 sequential elements including chiatanso_0.counter[25:0]. This clock has no specified timing constraint which may adversely impact design performance. 
+
+@N: FX1143 |Skipping assigning INTERNAL_VREF to iobanks, because the table of mapping from pin to iobank is not initialized.
+Finished Pre Mapping Phase.
+@N: BN225 |Writing default property annotation file C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\synthesis\main.sap.
+
+Starting constraint checker (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 255MB peak: 255MB)
+
+
+Finished constraint checker preprocessing (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 255MB peak: 255MB)
+
+
+Finished constraint checker (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 255MB peak: 255MB)
+
+Pre-mapping successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 166MB peak: 256MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+# Thu Jul 30 10:27:24 2026
+
+###########################################################]
+Map & Optimize Report
+
+# Thu Jul 30 10:27:25 2026
+
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09M-5
+Install: C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro
+OS: Windows 10 or later
+Hostname: MINH
+
+Implementation : synthesis
+Synopsys Microchip Technology Mapper, Version map202309act, Build 395R, Built Apr 29 2025 06:36:49, @
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 186MB peak: 186MB)
+
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF667 |Clock conversion disabled. (Command "set_option -fix_gated_and_generated_clocks 0" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 189MB peak: 202MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 189MB peak: 202MB)
+
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 191MB peak: 202MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 193MB peak: 202MB)
+
+
+Vector Gate Optimization Enabled: Optimizing  Partial Hanging Logic. 
+
+
+Starting Optimization and Mapping (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 249MB peak: 249MB)
+
+
+Finished RTL optimizations (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 253MB peak: 253MB)
+
+
+Starting factoring (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 254MB peak: 254MB)
+
+
+Finished factoring (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 254MB peak: 255MB)
+
+
+Available hyper_sources - for debug and ip models
+	None Found
+
+NConnInternalConnection caching is on
+
+Finished generic timing optimizations - Pass 1 (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 255MB peak: 255MB)
+
+
+Starting Early Timing Optimization (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 255MB peak: 255MB)
+
+
+Finished Early Timing Optimization (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 255MB peak: 256MB)
+
+
+Finished generic timing optimizations - Pass 2 (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 255MB peak: 256MB)
+
+
+Finished preparing to map (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 255MB peak: 256MB)
+
+
+Finished technology mapping (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 256MB peak: 256MB)
+
+Pass		 CPU time		Worst Slack		Luts / Registers
+------------------------------------------------------------
+   1		0h:00m:01s		     5.74ns		  58 /        31
+
+Added 0 Buffers
+Added 0 Cells via replication
+	Added 0 Sequential Cells via replication
+	Added 0 Combinational Cells via replication
+
+Finished technology timing optimizations and critical path resynthesis (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 256MB peak: 257MB)
+
+
+Finished restoring hierarchy (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 256MB peak: 257MB)
+
+
+Starting CDBProcessSetClockGroups... (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 257MB peak: 257MB)
+
+
+Finished with CDBProcessSetClockGroups (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 257MB peak: 258MB)
+
+
+Start Writing Netlists (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 209MB peak: 258MB)
+
+Writing Analyst data base C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\synthesis\synwork\main_m.srm
+
+Finished Writing Netlist Databases (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 257MB peak: 258MB)
+
+Writing Verilog Simulation files
+@N: BW103 |The default time unit for the Synopsys Constraint File (SDC or FDC) is 1ns.
+@N: BW107 |Synopsys Constraint File capacitance units using default value of 1pF 
+@W: BW156 :|Option "-name" of set_clock_groups cannot be forward-annotated; there is no equivalent option in your place-and-route tool.
+@W: BW156 :|Option "-name" of set_clock_groups cannot be forward-annotated; there is no equivalent option in your place-and-route tool.
+
+Finished Writing Verilog Simulation files (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 258MB peak: 258MB)
+
+
+Finished Writing Netlists (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 258MB peak: 259MB)
+
+
+Start final timing analysis (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 258MB peak: 259MB)
+
+@W: MT420 |Found inferred clock chiatanso|N_1_inferred_clock with period 10.00ns. Please declare a user-defined clock on net chiatanso_0.N_1.
+@W: MT420 |Found inferred clock main|clk with period 10.00ns. Please declare a user-defined clock on port clk.
+
+
+##### START OF TIMING REPORT #####[
+# Timing report written on Thu Jul 30 10:27:27 2026
+#
+
+
+Top view:               main
+Requested Frequency:    100.0 MHz
+Wire load mode:         top
+Paths requested:        5
+Constraint File(s):    C:\Users\huydr\Downloads\tesst\jkff counter bidirectional\designer\main\synthesis.fdc
+                       
+@N: MT320 |This timing report is an estimate of place and route data. For final timing results, use the FPGA vendor place and route report.
+
+@N: MT322 |Clock constraints include only register-to-register paths associated with each individual clock.
+
+
+
+Performance Summary
+*******************
+
+
+Worst slack in design: 5.870
+
+                                 Requested     Estimated     Requested     Estimated               Clock        Clock     
+Starting Clock                   Frequency     Frequency     Period        Period        Slack     Type         Group     
+--------------------------------------------------------------------------------------------------------------------------
+chiatanso|N_1_inferred_clock     100.0 MHz     242.2 MHz     10.000        4.130         5.870     inferred     (multiple)
+main|clk                         100.0 MHz     489.7 MHz     10.000        2.042         7.958     inferred     (multiple)
+==========================================================================================================================
+
+
+
+
+
+Clock Relationships
+*******************
+
+Clocks                                                      |    rise  to  rise   |    fall  to  fall   |    rise  to  fall   |    fall  to  rise 
+--------------------------------------------------------------------------------------------------------------------------------------------------
+Starting                      Ending                        |  constraint  slack  |  constraint  slack  |  constraint  slack  |  constraint  slack
+--------------------------------------------------------------------------------------------------------------------------------------------------
+chiatanso|N_1_inferred_clock  chiatanso|N_1_inferred_clock  |  10.000      5.871  |  No paths    -      |  No paths    -      |  No paths    -    
+main|clk                      main|clk                      |  10.000      7.958  |  No paths    -      |  No paths    -      |  No paths    -    
+==================================================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+
+Interface Information 
+*********************
+
+No IO constraint found
+
+
+
+====================================
+Detailed Report for Clock: chiatanso|N_1_inferred_clock
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                  Starting                                                    Arrival          
+Instance          Reference                        Type     Pin     Net       Time        Slack
+                  Clock                                                                        
+-----------------------------------------------------------------------------------------------
+jk_ff_0_0_0.Q     chiatanso|N_1_inferred_clock     SLE      Q       Q_3_c     0.218       5.870
+jk_ff_0.Q         chiatanso|N_1_inferred_clock     SLE      Q       Q_0_c     0.218       6.573
+jk_ff_0_0.Q       chiatanso|N_1_inferred_clock     SLE      Q       Q_1_c     0.218       6.655
+jkff_rst1_0.Q     chiatanso|N_1_inferred_clock     SLE      Q       Q_2_c     0.218       6.996
+===============================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                  Starting                                                   Required          
+Instance          Reference                        Type     Pin     Net      Time         Slack
+                  Clock                                                                        
+-----------------------------------------------------------------------------------------------
+jkff_rst1_0.Q     chiatanso|N_1_inferred_clock     SLE      D       Q_3      10.000       5.870
+jkff_rst1_0.Q     chiatanso|N_1_inferred_clock     SLE      EN      Q7_i     9.873        5.918
+jk_ff_0_0_0.Q     chiatanso|N_1_inferred_clock     SLE      D       Q_3      10.000       5.932
+jk_ff_0_0_0.Q     chiatanso|N_1_inferred_clock     SLE      EN      Q7_i     9.873        5.979
+jk_ff_0_0.Q       chiatanso|N_1_inferred_clock     SLE      EN      Q7_i     9.873        6.996
+jk_ff_0_0.Q       chiatanso|N_1_inferred_clock     SLE      D       Q_3      10.000       7.035
+jk_ff_0.Q         chiatanso|N_1_inferred_clock     SLE      D       Q_3      10.000       7.157
+===============================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      10.000
+    - Setup time:                            0.000
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         10.000
+
+    - Propagation time:                      4.130
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     5.870
+
+    Number of logic level(s):                4
+    Starting point:                          jk_ff_0_0_0.Q / Q
+    Ending point:                            jkff_rst1_0.Q / D
+    The start point is clocked by            chiatanso|N_1_inferred_clock [rising] (rise=0.000 fall=5.000 period=10.000) on pin CLK
+    The end   point is clocked by            chiatanso|N_1_inferred_clock [rising] (rise=0.000 fall=5.000 period=10.000) on pin CLK
+
+Instance / Net                   Pin      Pin               Arrival     No. of    
+Name                   Type      Name     Dir     Delay     Time        Fan Out(s)
+----------------------------------------------------------------------------------
+jk_ff_0_0_0.Q          SLE       Q        Out     0.218     0.218 r     -         
+Q_3_c                  Net       -        -       1.009     -           6         
+q3_bu                  NAND2     B        In      -         1.227 r     -         
+q3_bu                  NAND2     Y        Out     0.170     1.397 f     -         
+NAND2_0_Y              Net       -        -       0.948     -           2         
+NOR4_0                 NOR4      D        In      -         2.345 f     -         
+NOR4_0                 NOR4      Y        Out     0.293     2.638 r     -         
+NOR4_0_Y               Net       -        -       0.948     -           1         
+OR2_0_0_0              OR2       B        In      -         3.586 r     -         
+OR2_0_0_0              OR2       Y        Out     0.169     3.755 r     -         
+OR2_0_0_0_Y            Net       -        -       0.124     -           2         
+jkff_rst1_0.Q_3_f0     CFG3      C        In      -         3.879 r     -         
+jkff_rst1_0.Q_3_f0     CFG3      Y        Out     0.132     4.011 f     -         
+Q_3                    Net       -        -       0.118     -           1         
+jkff_rst1_0.Q          SLE       D        In      -         4.130 f     -         
+==================================================================================
+Total path delay (propagation time + setup) of 4.130 is 0.983(23.8%) logic and 3.147(76.2%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+
+
+====================================
+Detailed Report for Clock: main|clk
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                            Starting                                       Arrival          
+Instance                    Reference     Type     Pin     Net             Time        Slack
+                            Clock                                                           
+--------------------------------------------------------------------------------------------
+chiatanso_0.counter[0]      main|clk      SLE      Q       counter[0]      0.201       7.958
+chiatanso_0.counter[13]     main|clk      SLE      Q       counter[13]     0.201       8.025
+chiatanso_0.counter[14]     main|clk      SLE      Q       counter[14]     0.201       8.071
+chiatanso_0.counter[19]     main|clk      SLE      Q       counter[19]     0.201       8.071
+chiatanso_0.counter[6]      main|clk      SLE      Q       counter[6]      0.218       8.101
+chiatanso_0.counter[20]     main|clk      SLE      Q       counter[20]     0.201       8.117
+chiatanso_0.counter[16]     main|clk      SLE      Q       counter[16]     0.201       8.139
+chiatanso_0.counter[4]      main|clk      SLE      Q       counter[4]      0.201       8.169
+chiatanso_0.counter[18]     main|clk      SLE      Q       counter[18]     0.201       8.169
+chiatanso_0.counter[23]     main|clk      SLE      Q       counter[23]     0.218       8.181
+============================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                            Starting                                         Required          
+Instance                    Reference     Type     Pin     Net               Time         Slack
+                            Clock                                                              
+-----------------------------------------------------------------------------------------------
+chiatanso_0.counter[6]      main|clk      SLE      D       counter_3[6]      10.000       7.958
+chiatanso_0.counter[11]     main|clk      SLE      D       counter_3[11]     10.000       7.958
+chiatanso_0.counter[12]     main|clk      SLE      D       counter_3[12]     10.000       7.958
+chiatanso_0.counter[13]     main|clk      SLE      D       counter_3[13]     10.000       7.958
+chiatanso_0.counter[14]     main|clk      SLE      D       counter_3[14]     10.000       7.958
+chiatanso_0.counter[16]     main|clk      SLE      D       counter_3[16]     10.000       7.958
+chiatanso_0.counter[18]     main|clk      SLE      D       counter_3[18]     10.000       7.958
+chiatanso_0.counter[19]     main|clk      SLE      D       counter_3[19]     10.000       7.958
+chiatanso_0.counter[20]     main|clk      SLE      D       counter_3[20]     10.000       7.958
+chiatanso_0.counter[21]     main|clk      SLE      D       counter_3[21]     10.000       7.958
+===============================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      10.000
+    - Setup time:                            0.000
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         10.000
+
+    - Propagation time:                      2.042
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 7.958
+
+    Number of logic level(s):                3
+    Starting point:                          chiatanso_0.counter[0] / Q
+    Ending point:                            chiatanso_0.counter[6] / D
+    The start point is clocked by            main|clk [rising] (rise=0.000 fall=5.000 period=10.000) on pin CLK
+    The end   point is clocked by            main|clk [rising] (rise=0.000 fall=5.000 period=10.000) on pin CLK
+
+Instance / Net                        Pin      Pin               Arrival     No. of    
+Name                         Type     Name     Dir     Delay     Time        Fan Out(s)
+---------------------------------------------------------------------------------------
+chiatanso_0.counter[0]       SLE      Q        Out     0.201     0.201 f     -         
+counter[0]                   Net      -        -       0.547     -           3         
+chiatanso_0.counter8_13      CFG4     D        In      -         0.748 f     -         
+chiatanso_0.counter8_13      CFG4     Y        Out     0.192     0.939 f     -         
+counter8_13                  Net      -        -       0.118     -           1         
+chiatanso_0.counter8         CFG4     C        In      -         1.057 f     -         
+chiatanso_0.counter8         CFG4     Y        Out     0.145     1.203 f     -         
+counter8                     Net      -        -       0.674     -           13        
+chiatanso_0.counter_3[6]     CFG2     A        In      -         1.877 f     -         
+chiatanso_0.counter_3[6]     CFG2     Y        Out     0.047     1.924 r     -         
+counter_3[6]                 Net      -        -       0.118     -           1         
+chiatanso_0.counter[6]       SLE      D        In      -         2.042 r     -         
+=======================================================================================
+Total path delay (propagation time + setup) of 2.042 is 0.585(28.6%) logic and 1.457(71.4%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+
+##### END OF TIMING REPORT #####]
+
+Timing exceptions that could not be applied
+
+Finished final timing analysis (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 259MB peak: 259MB)
+
+
+Finished timing report (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 259MB peak: 259MB)
+
+---------------------------------------
+Resource Usage Report for main 
+
+Mapping to part: mpfs095tfcvg784-1
+Cell usage:
+AND2            1 use
+AND3            3 uses
+CLKINT          2 uses
+NAND2           2 uses
+NOR2            1 use
+NOR3            1 use
+NOR4            1 use
+OR2             4 uses
+OR3             2 uses
+XOR2            2 uses
+CFG1           2 uses
+CFG2           18 uses
+CFG3           3 uses
+CFG4           9 uses
+
+Carry cells:
+ARI1            26 uses - used for arithmetic functions
+
+
+Sequential Cells: 
+SLE            31 uses
+
+DSP Blocks:    0 of 292 (0%)
+
+I/O ports: 7
+I/O primitives: 7
+INBUF          3 uses
+OUTBUF         4 uses
+
+
+Global Clock Buffers: 2
+
+Total LUTs:    58
+
+Extra resources required for RAM and MACC_PA interface logic during P&R:
+
+RAM64X12 Interface Logic : SLEs = 0; LUTs = 0;
+RAM1K20  Interface Logic : SLEs = 0; LUTs = 0;
+MACC_PA     Interface Logic : SLEs = 0; LUTs = 0;
+MACC_PA_BC_ROM     Interface Logic : SLEs = 0; LUTs = 0;
+
+Total number of SLEs after P&R:  31 + 0 + 0 + 0 = 31;
+Total number of LUTs after P&R:  58 + 0 + 0 + 0 = 58;
+
+Mapper successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 128MB peak: 259MB)
+
+Process took 0h:00m:02s realtime, 0h:00m:02s cputime
+# Thu Jul 30 10:27:27 2026
+
+###########################################################]

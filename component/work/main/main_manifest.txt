@@ -1,0 +1,11 @@
+Microchip Technology Inc. - Microchip Libero Software Release 2025.1 (Version 2025.1.0.14)
+
+Date      :  Fri Jul 31 10:51:57 2026
+Project   :  C:\Users\huydr\Downloads\BACKUP\BACKUP
+Component :  main
+Family    :  PolarFireSoC
+
+
+HDL source files for all Synthesis and Simulation tools:
+    C:/Users/huydr/Downloads/BACKUP/BACKUP/component/work/main/main.v
+

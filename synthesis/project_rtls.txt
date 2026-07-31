@@ -1,0 +1,8 @@
+"C:\Microchip\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\generic\acg5.v"
+"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\syn_comps.v"
+"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\buffer.v"
+"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\clock_divider.v"
+"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\jkff.v"
+"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\rst1jkff.v"
+"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\work\main\main.v"
+"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\MSS_syn_comps.v"

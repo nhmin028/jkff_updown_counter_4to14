@@ -1,0 +1,8 @@
+Detailed Resource Usage
+Module Name,Fabric 4LUT,Fabric DFF,Single-Ended I/O,Chip Globals
+Primitives/Primitives,18,0,7,1
+chiatanso_0/Primitives,49,27,0,1
+jk_ff_0/Primitives,1,1,0,0
+jk_ff_0_0/Primitives,2,1,0,0
+jk_ff_0_0_0/Primitives,2,1,0,0
+jkff_rst1_0/Primitives,2,1,0,0

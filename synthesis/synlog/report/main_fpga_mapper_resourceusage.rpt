@@ -1,0 +1,48 @@
+Resource Usage Report for main 
+
+Mapping to part: mpfs095tfcvg784-1
+Cell usage:
+AND2            2 uses
+AND3            2 uses
+CLKINT          2 uses
+NAND2           2 uses
+NOR2            1 use
+NOR3            1 use
+NOR4            2 uses
+OR2             4 uses
+OR3             2 uses
+XOR2            2 uses
+CFG1           2 uses
+CFG2           17 uses
+CFG3           3 uses
+CFG4           8 uses
+
+Carry cells:
+ARI1            26 uses - used for arithmetic functions
+
+
+Sequential Cells: 
+SLE            31 uses
+
+DSP Blocks:    0 of 292 (0%)
+
+I/O ports: 7
+I/O primitives: 7
+INBUF          3 uses
+OUTBUF         4 uses
+
+
+Global Clock Buffers: 2
+
+Total LUTs:    56
+
+Extra resources required for RAM and MACC_PA interface logic during P&R:
+
+RAM64X12 Interface Logic : SLEs = 0; LUTs = 0;
+RAM1K20  Interface Logic : SLEs = 0; LUTs = 0;
+MACC_PA     Interface Logic : SLEs = 0; LUTs = 0;
+MACC_PA_BC_ROM     Interface Logic : SLEs = 0; LUTs = 0;
+
+Total number of SLEs after P&R:  31 + 0 + 0 + 0 = 31;
+Total number of LUTs after P&R:  56 + 0 + 0 + 0 = 56;
+

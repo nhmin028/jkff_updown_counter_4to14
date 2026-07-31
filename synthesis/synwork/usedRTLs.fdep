@@ -1,0 +1,9 @@
+#List of actual used RTLs.
+
+File                                                                       Type     IN_PROJECT/INCLUDED/LIBRARY
+
+"C:\Users\huydr\Downloads\BACKUP\BACKUP\component\work\main\main.v"     verilog                      IN PROJECT
+"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\rst1jkff.v"                 verilog                      IN PROJECT
+"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\jkff.v"                     verilog                      IN PROJECT
+"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\clock_divider.v"            verilog                      IN PROJECT
+"C:\Users\huydr\Downloads\BACKUP\BACKUP\hdl\buffer.v"                   verilog                      IN PROJECT

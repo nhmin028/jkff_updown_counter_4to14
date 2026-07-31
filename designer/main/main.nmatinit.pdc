@@ -1,0 +1,117 @@
+# Microchip Physical design constraints file
+
+# Version: 2025.1 2025.1.0.14
+
+# Design Name: main 
+
+# Input Netlist Format: EDIF 
+
+# Family: PolarFireSoC , Die: MPFS095T , Package: FCSG325 , Speed grade: -1 
+
+# Date generated: Thu Jul 30 13:29:47 2026 
+
+
+#
+# I/O constraints
+#
+
+set_io -port_name Q_0 -DIRECTION OUTPUT -pin_name T18 -fixed false
+set_io -port_name Q_1 -DIRECTION OUTPUT -pin_name V17 -fixed false
+set_io -port_name Q_2 -DIRECTION OUTPUT -pin_name U20 -fixed false
+set_io -port_name Q_3 -DIRECTION OUTPUT -pin_name U21 -fixed false
+set_io -port_name clk -DIRECTION INPUT -pin_name R18 -fixed false
+set_io -port_name rst_n -DIRECTION INPUT -pin_name T19 -fixed false
+set_io -port_name x_input -DIRECTION INPUT -pin_name U17 -fixed false
+
+#
+# Core cell constraints
+#
+
+set_location -inst_name AND2_0 -fixed false -x 2004 -y 147
+set_location -inst_name chiatanso_0/counter\[4\] -fixed false -x 1336 -y 37
+set_location -inst_name jk_ff_0_0/Q_3_f0 -fixed false -x 2008 -y 147
+set_location -inst_name chiatanso_0/counter\[11\] -fixed false -x 1362 -y 37
+set_location -inst_name chiatanso_0/counter\[9\] -fixed false -x 1341 -y 37
+set_location -inst_name jkff_rst1_0/Q7_i -fixed false -x 2005 -y 144
+set_location -inst_name chiatanso_0/counter8_12 -fixed false -x 1359 -y 36
+set_location -inst_name OR2_0_0_0 -fixed false -x 2014 -y 144
+set_location -inst_name jkff_rst1_0/Q_3_f0 -fixed false -x 2015 -y 144
+set_location -inst_name chiatanso_0/counter_3\[11\] -fixed false -x 1362 -y 36
+set_location -inst_name chiatanso_0/counter\[8\] -fixed false -x 1340 -y 37
+set_location -inst_name chiatanso_0/counter_3\[14\] -fixed false -x 1348 -y 39
+set_location -inst_name jk_ff_0_0_0/Q -fixed false -x 2013 -y 145
+set_location -inst_name chiatanso_0/counter\[19\] -fixed false -x 1352 -y 40
+set_location -inst_name chiatanso_0/counter\[10\] -fixed false -x 1342 -y 37
+set_location -inst_name chiatanso_0/counter_3\[12\] -fixed false -x 1355 -y 39
+set_location -inst_name chiatanso_0/counter8_15 -fixed false -x 1354 -y 39
+set_location -inst_name chiatanso_0/clk_out_RNO -fixed false -x 1350 -y 39
+set_location -inst_name XOR2_0 -fixed false -x 2015 -y 147
+set_location -inst_name chiatanso_0/counter\[12\] -fixed false -x 1355 -y 40
+set_location -inst_name chiatanso_0/counter\[21\] -fixed false -x 1349 -y 40
+set_location -inst_name OR3_0 -fixed false -x 2014 -y 147
+set_location -inst_name XOR2_1 -fixed false -x 2006 -y 147
+set_location -inst_name chiatanso_0/counter\[2\] -fixed false -x 1334 -y 37
+set_location -inst_name jk_ff_0_0/Q7_i -fixed false -x 2012 -y 147
+set_location -inst_name chiatanso_0/counter\[16\] -fixed false -x 1347 -y 40
+set_location -inst_name chiatanso_0/counter\[14\] -fixed false -x 1348 -y 40
+set_location -inst_name OR2_0_0 -fixed false -x 2008 -y 144
+set_location -inst_name chiatanso_0/counter\[3\] -fixed false -x 1335 -y 37
+set_location -inst_name chiatanso_0/counter8_23 -fixed false -x 1365 -y 39
+set_location -inst_name chiatanso_0/counter_3\[21\] -fixed false -x 1349 -y 39
+set_location -inst_name chiatanso_0/counter_3\[24\] -fixed false -x 1364 -y 36
+set_location -inst_name chiatanso_0/counter\[13\] -fixed false -x 1346 -y 40
+set_location -inst_name AND3_0 -fixed false -x 2007 -y 144
+set_location -inst_name OR3_1 -fixed false -x 2011 -y 147
+set_location -inst_name chiatanso_0/N_1_inferred_clock_RNIER5C2 -fixed false -x 1164 -y 0
+set_location -inst_name chiatanso_0/counter\[6\] -fixed false -x 1361 -y 37
+set_location -inst_name chiatanso_0/counter\[20\] -fixed false -x 1344 -y 40
+set_location -inst_name jkff_rst1_0/Q -fixed false -x 2015 -y 145
+set_location -inst_name chiatanso_0/counter8_14 -fixed false -x 1364 -y 39
+set_location -inst_name chiatanso_0/counter8_13 -fixed false -x 1366 -y 36
+set_location -inst_name chiatanso_0/counter_3\[22\] -fixed false -x 1351 -y 39
+set_location -inst_name chiatanso_0/counter_3\[18\] -fixed false -x 1345 -y 39
+set_location -inst_name chiatanso_0/counter\[22\] -fixed false -x 1351 -y 40
+set_location -inst_name chiatanso_0/counter_3\[20\] -fixed false -x 1344 -y 39
+set_location -inst_name chiatanso_0/counter_3\[6\] -fixed false -x 1361 -y 36
+set_location -inst_name jk_ff_0_0_0/Q7_i -fixed false -x 2009 -y 144
+set_location -inst_name chiatanso_0/counter8_16 -fixed false -x 1353 -y 39
+set_location -inst_name chiatanso_0/counter_3\[13\] -fixed false -x 1346 -y 39
+set_location -inst_name chiatanso_0/counter\[0\] -fixed false -x 1360 -y 37
+set_location -inst_name chiatanso_0/counter8_18 -fixed false -x 1365 -y 36
+set_location -inst_name jk_ff_0_0_0/Q_3_f0 -fixed false -x 2013 -y 144
+set_location -inst_name chiatanso_0/counter\[24\] -fixed false -x 1364 -y 37
+set_location -inst_name chiatanso_0/counter_RNO\[0\] -fixed false -x 1360 -y 36
+set_location -inst_name NOR3_0 -fixed false -x 2010 -y 144
+set_location -inst_name NOR4_0 -fixed false -x 2012 -y 144
+set_location -inst_name q3_bu -fixed false -x 2004 -y 138
+set_location -inst_name chiatanso_0/counter\[23\] -fixed false -x 1355 -y 37
+set_location -inst_name chiatanso_0/counter\[15\] -fixed false -x 1347 -y 37
+set_location -inst_name jk_ff_0/Q_RNO -fixed false -x 2013 -y 147
+set_location -inst_name jk_ff_0_0/Q -fixed false -x 2008 -y 148
+set_location -inst_name AND3_0_0 -fixed false -x 2011 -y 144
+set_location -inst_name chiatanso_0/counter\[7\] -fixed false -x 1339 -y 37
+set_location -inst_name chiatanso_0/counter8 -fixed false -x 1358 -y 36
+set_location -inst_name chiatanso_0/counter_3\[19\] -fixed false -x 1352 -y 39
+set_location -inst_name chiatanso_0/counter\[18\] -fixed false -x 1345 -y 40
+set_location -inst_name chiatanso_0/N_1_inferred_clock_RNIER5C2/U0_RGB1 -fixed false -x 1602 -y 150
+set_location -inst_name NOR2_0 -fixed false -x 2005 -y 147
+set_location -inst_name chiatanso_0/counter\[1\] -fixed false -x 1333 -y 37
+set_location -inst_name NOR4_1 -fixed false -x 2006 -y 144
+set_location -inst_name chiatanso_0/counter\[17\] -fixed false -x 1349 -y 37
+set_location -inst_name I_1/U0_RGB1 -fixed false -x 1597 -y 44
+set_location -inst_name I_1 -fixed false -x 1166 -y 0
+set_location -inst_name chiatanso_0/clk_out -fixed false -x 1350 -y 40
+set_location -inst_name AND2_1 -fixed false -x 2007 -y 147
+set_location -inst_name OR2_0 -fixed false -x 2004 -y 144
+set_location -inst_name jk_ff_0/Q -fixed false -x 2013 -y 148
+set_location -inst_name chiatanso_0/counter_3\[16\] -fixed false -x 1347 -y 39
+set_location -inst_name chiatanso_0/counter\[5\] -fixed false -x 1337 -y 37
+set_location -inst_name NAND2_0 -fixed false -x 2010 -y 147
+set_location -inst_name OR2_0_0_1 -fixed false -x 2009 -y 147
+set_location -inst_name chiatanso_0/counter\[25\] -fixed false -x 1357 -y 37
+set_location -inst_name chiatanso_0/counter8_17 -fixed false -x 1363 -y 36
+set_location -inst_name chiatanso_0/un3_counter_s_1_33 -fixed false -x 1332 -y 36
+set_location -inst_name I_1/U0_IOBA -fixed false -x 1598 -y 215
+set_location -inst_name chiatanso_0/un3_counter_s_1_33_CC_0 -fixed false -x 1332 -y 38
+set_location -inst_name chiatanso_0/un3_counter_s_1_33_CC_1 -fixed false -x 1344 -y 38
+set_location -inst_name chiatanso_0/un3_counter_s_1_33_CC_2 -fixed false -x 1356 -y 38

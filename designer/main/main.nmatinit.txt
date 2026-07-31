@@ -1,0 +1,117 @@
+# Microchip NMAT TXT File
+
+# Version: 2025.1 2025.1.0.14
+
+# Design Name: main 
+
+# Input Netlist Format: EDIF 
+
+# Family: PolarFireSoC , Die: MPFS095T , Package: FCSG325 , Speed grade: -1 
+
+# Date generated: Thu Jul 30 13:29:47 2026 
+
+
+#
+# I/O constraints
+#
+
+set_io Q_0 T18
+set_io Q_1 V17
+set_io Q_2 U20
+set_io Q_3 U21
+set_io clk R18
+set_io rst_n T19
+set_io x_input U17
+
+#
+# Core cell constraints
+#
+
+set_location AND2_0 2004 147
+set_location chiatanso_0/counter[4] 1336 37
+set_location jk_ff_0_0/Q_3_f0 2008 147
+set_location chiatanso_0/counter[11] 1362 37
+set_location chiatanso_0/counter[9] 1341 37
+set_location jkff_rst1_0/Q7_i 2005 144
+set_location chiatanso_0/counter8_12 1359 36
+set_location OR2_0_0_0 2014 144
+set_location jkff_rst1_0/Q_3_f0 2015 144
+set_location chiatanso_0/counter_3[11] 1362 36
+set_location chiatanso_0/counter[8] 1340 37
+set_location chiatanso_0/counter_3[14] 1348 39
+set_location jk_ff_0_0_0/Q 2013 145
+set_location chiatanso_0/counter[19] 1352 40
+set_location chiatanso_0/counter[10] 1342 37
+set_location chiatanso_0/counter_3[12] 1355 39
+set_location chiatanso_0/counter8_15 1354 39
+set_location chiatanso_0/clk_out_RNO 1350 39
+set_location XOR2_0 2015 147
+set_location chiatanso_0/counter[12] 1355 40
+set_location chiatanso_0/counter[21] 1349 40
+set_location OR3_0 2014 147
+set_location XOR2_1 2006 147
+set_location chiatanso_0/counter[2] 1334 37
+set_location jk_ff_0_0/Q7_i 2012 147
+set_location chiatanso_0/counter[16] 1347 40
+set_location chiatanso_0/counter[14] 1348 40
+set_location OR2_0_0 2008 144
+set_location chiatanso_0/counter[3] 1335 37
+set_location chiatanso_0/counter8_23 1365 39
+set_location chiatanso_0/counter_3[21] 1349 39
+set_location chiatanso_0/counter_3[24] 1364 36
+set_location chiatanso_0/counter[13] 1346 40
+set_location AND3_0 2007 144
+set_location OR3_1 2011 147
+set_location chiatanso_0/N_1_inferred_clock_RNIER5C2 1164 0
+set_location chiatanso_0/counter[6] 1361 37
+set_location chiatanso_0/counter[20] 1344 40
+set_location jkff_rst1_0/Q 2015 145
+set_location chiatanso_0/counter8_14 1364 39
+set_location chiatanso_0/counter8_13 1366 36
+set_location chiatanso_0/counter_3[22] 1351 39
+set_location chiatanso_0/counter_3[18] 1345 39
+set_location chiatanso_0/counter[22] 1351 40
+set_location chiatanso_0/counter_3[20] 1344 39
+set_location chiatanso_0/counter_3[6] 1361 36
+set_location jk_ff_0_0_0/Q7_i 2009 144
+set_location chiatanso_0/counter8_16 1353 39
+set_location chiatanso_0/counter_3[13] 1346 39
+set_location chiatanso_0/counter[0] 1360 37
+set_location chiatanso_0/counter8_18 1365 36
+set_location jk_ff_0_0_0/Q_3_f0 2013 144
+set_location chiatanso_0/counter[24] 1364 37
+set_location chiatanso_0/counter_RNO[0] 1360 36
+set_location NOR3_0 2010 144
+set_location NOR4_0 2012 144
+set_location q3_bu 2004 138
+set_location chiatanso_0/counter[23] 1355 37
+set_location chiatanso_0/counter[15] 1347 37
+set_location jk_ff_0/Q_RNO 2013 147
+set_location jk_ff_0_0/Q 2008 148
+set_location AND3_0_0 2011 144
+set_location chiatanso_0/counter[7] 1339 37
+set_location chiatanso_0/counter8 1358 36
+set_location chiatanso_0/counter_3[19] 1352 39
+set_location chiatanso_0/counter[18] 1345 40
+set_location chiatanso_0/N_1_inferred_clock_RNIER5C2/U0_RGB1 1602 150
+set_location NOR2_0 2005 147
+set_location chiatanso_0/counter[1] 1333 37
+set_location NOR4_1 2006 144
+set_location chiatanso_0/counter[17] 1349 37
+set_location I_1/U0_RGB1 1597 44
+set_location I_1 1166 0
+set_location chiatanso_0/clk_out 1350 40
+set_location AND2_1 2007 147
+set_location OR2_0 2004 144
+set_location jk_ff_0/Q 2013 148
+set_location chiatanso_0/counter_3[16] 1347 39
+set_location chiatanso_0/counter[5] 1337 37
+set_location NAND2_0 2010 147
+set_location OR2_0_0_1 2009 147
+set_location chiatanso_0/counter[25] 1357 37
+set_location chiatanso_0/counter8_17 1363 36
+set_location chiatanso_0/un3_counter_s_1_33 1332 36
+set_location I_1/U0_IOBA 1598 215
+set_location chiatanso_0/un3_counter_s_1_33_CC_0 1332 38
+set_location chiatanso_0/un3_counter_s_1_33_CC_1 1344 38
+set_location chiatanso_0/un3_counter_s_1_33_CC_2 1356 38

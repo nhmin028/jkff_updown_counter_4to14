@@ -1,0 +1,13 @@
+Microchip Technology Inc. - Microchip Libero Software Release 2025.1 (Version 2025.1.0.14)
+
+Date      :  Thu Jul 30 00:18:16 2026
+Project   :  C:\Users\huydr\Downloads\tesst\testnew
+Component :  RESET_GEN_C1
+Family    :  PolarFireSoC
+
+
+Stimulus files for all Simulation tools:
+    C:/Users/huydr/Downloads/tesst/testnew/component/work/RESET_GEN_C1/RESET_GEN_C1.v
+    C:/Users/huydr/Downloads/tesst/testnew/component/work/RESET_GEN_C1/RESET_GEN_C1.v
+    C:/Users/huydr/Downloads/tesst/testnew/component/Actel/Simulation/RESET_GEN/1.0.1/RESET_GEN.v
+

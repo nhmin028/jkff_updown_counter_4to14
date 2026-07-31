@@ -1,0 +1,2 @@
+@W: MT530 :"c:\users\huydr\downloads\backup\backup\hdl\jkff.v":9:0:9:5|Found inferred clock chiatanso|N_1_inferred_clock which controls 4 sequential elements including jk_ff_0.Q. This clock has no specified timing constraint which may adversely impact design performance. 
+@W: MT530 :"c:\users\huydr\downloads\backup\backup\hdl\clock_divider.v":9:4:9:9|Found inferred clock main|clk which controls 27 sequential elements including chiatanso_0.counter[25:0]. This clock has no specified timing constraint which may adversely impact design performance. 
